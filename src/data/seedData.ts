@@ -6,7 +6,7 @@ export function createSeedState(): AppState {
     user: {
       id: 'usr-demo-owner',
       name: 'Sabiha',
-      email: 'sabihasabu201@gmail.com',
+      email: 'demo@example.com',
       businessName: 'Dhaka Tech & Mart',
       role: 'Owner',
       provider: 'local',
@@ -15,7 +15,7 @@ export function createSeedState(): AppState {
       ownerName: 'Sabiha',
       ownerInitials: 'S',
       ownerRole: 'Owner',
-      ownerEmail: 'sabihasabu201@gmail.com',
+      ownerEmail: 'demo@example.com',
       phone: '+880 1711-004821',
       address: 'House 24, Road 11, Banani, Dhaka 1213',
       emailAlerts: true,

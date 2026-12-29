@@ -251,7 +251,7 @@ export function loadWorkspaceState(fallback: AppState): AppState {
         ? {
             ...saved.user,
             name: 'Sabiha',
-            email: 'sabihasabu201@gmail.com',
+            email: 'demo@example.com',
           }
         : saved.user,
     preferences: isLegacyOwner
@@ -259,7 +259,7 @@ export function loadWorkspaceState(fallback: AppState): AppState {
           ...saved.preferences,
           ownerName: 'Sabiha',
           ownerInitials: 'S',
-          ownerEmail: 'sabihasabu201@gmail.com',
+          ownerEmail: 'demo@example.com',
         }
       : saved.preferences,
     businesses: saved.businesses.map((biz) => ({
@@ -295,7 +295,7 @@ export async function authenticateUserLocal(email: string, password: string): Pr
 
   return {
     id: `usr-${Date.now()}`,
-    name: email.toLowerCase() === 'sabihasabu201@gmail.com' ? 'Sabiha' : nameFromEmail,
+    name: email.toLowerCase() === 'demo@example.com' ? 'Sabiha' : nameFromEmail,
     email,
     businessName: 'Dhaka Tech & Mart',
     role: 'Owner',
@@ -338,7 +338,9 @@ export async function getSupabaseSession(): Promise<Session | null> {
 
 export async function signInWithSupabase(email: string, password: string): Promise<AuthUser> {
   const client = getSupabaseClient();
-  if (!client) {
+  const isSampleDemoLogin =
+    email.trim().toLowerCase() === 'demo@example.com' && password === 'demo-only-123';
+  if (!client || isSampleDemoLogin) {
     return authenticateUserLocal(email, password);
   }
   const {data, error} = await client.auth.signInWithPassword({email, password});

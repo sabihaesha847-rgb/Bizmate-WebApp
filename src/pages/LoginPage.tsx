@@ -22,8 +22,8 @@ export function LoginPage() {
   } = useForm<LoginFormValues>({
     resolver: zodResolver(loginSchema),
     defaultValues: {
-      email: 'sabihasabu201@gmail.com',
-      password: 'password123',
+      email: 'demo@example.com',
+      password: 'demo-only-123',
     },
   });
 
@@ -86,13 +86,17 @@ export function LoginPage() {
         <button
           type="button"
           onClick={() => {
-            setValue('email', 'sabihasabu201@gmail.com');
-            setValue('password', 'password123');
+            setValue('email', 'demo@example.com');
+            setValue('password', 'demo-only-123');
           }}
           className="h-9 rounded-lg bg-secondary-bg border border-light-blue-border text-[12px] font-semibold text-light-on-primary-container hover:bg-light-blue-surface transition-colors"
         >
-          Use sample owner account
+          Use sample demo login
         </button>
+
+        <p className="text-[12px] text-muted-text text-center">
+          Sample demo login: demo@example.com / demo-only-123
+        </p>
 
         <p className="text-[13px] text-secondary-text text-center">
           New to BizMate?{' '}
