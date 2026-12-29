@@ -1,0 +1,6 @@
+{
+  "name": "BizMate",
+  "description": "Business overview dashboard for managing revenue, invoices, inventory, pricing profitability, sales leads, and AI-assisted customer support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

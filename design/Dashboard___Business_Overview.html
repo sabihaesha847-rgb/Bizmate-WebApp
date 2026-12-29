@@ -1,0 +1,1695 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BizMate — Business Overview Dashboard</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="08f4593909bf03f6===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-blue': '#0EA5E9',
+        'secondary-blue': '#0284C7',
+        'sky-blue': '#38BDF8',
+        'light-sky-blue': '#7DD3FC',
+        'main-bg': '#F8FCFF',
+        'secondary-bg': '#F0F9FF',
+        'light-blue-surface': '#E0F2FE',
+        'card-bg': '#FFFFFF',
+        'primary-text': '#0F172A',
+        'secondary-text': '#475569',
+        'muted-text': '#94A3B8',
+        'default-border': '#E2E8F0',
+        'light-blue-border': '#BAE6FD',
+        'success': '#16A34A',
+        'success-surface': '#DCFCE7',
+        'on-success-surface': '#14532D',
+        'warning': '#F59E0B',
+        'warning-surface': '#FEF3C7',
+        'on-warning-surface': '#78350F',
+        'danger': '#DC2626',
+        'danger-surface': '#FEE2E2',
+        'on-danger-surface': '#7F1D1D',
+        'info': '#0284C7',
+        'info-surface': '#E0F2FE',
+        'on-info-surface': '#0C4A6E',
+        'light-primary': '#006591',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E0F2FE',
+        'light-on-primary-container': '#0273AE',
+        'light-secondary': '#3C627D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F0F9FF',
+        'light-on-secondary-container': '#0F172A',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#7F1D1D',
+        'light-background': '#F8FCFF',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F8FCFF',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#F0F9FF',
+        'light-on-surface-variant': '#475569',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F9FF',
+        'light-surface-container': '#E0F2FE',
+        'light-surface-container-high': '#BAE6FD',
+        'light-outline': '#94A3B8',
+        'light-outline-variant': '#E2E8F0',
+        'dark-primary': '#7DD3FC',
+        'dark-on-primary': '#00344D',
+        'dark-primary-container': '#004C6E',
+        'dark-on-primary-container': '#E0F2FE',
+        'dark-secondary': '#A5CBE9',
+        'dark-on-secondary': '#04344C',
+        'dark-secondary-container': '#1E293B',
+        'dark-on-secondary-container': '#E2E8F0',
+        'dark-error': '#FCA5A5',
+        'dark-on-error': '#7F1D1D',
+        'dark-error-container': '#991B1B',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#0F172A',
+        'dark-on-background': '#F8FAFC',
+        'dark-surface': '#0F172A',
+        'dark-on-surface': '#F8FAFC',
+        'dark-surface-variant': '#1E293B',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-surface-container-lowest': '#0B1120',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#334155',
+        'dark-surface-container-high': '#475569',
+        'dark-outline': '#64748B',
+        'dark-outline-variant': '#334155',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '28px',
+        '4xl': '32px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'kpi': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'caption': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-sm': ['30px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['26px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'kpi-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'caption': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+
+  <div class="min-h-screen flex bg-light-background">
+
+    <!-- Mobile Sidebar Backdrop -->
+    <div id="sidebar-backdrop" class="fixed inset-0 bg-primary-text/30 z-30 lg:hidden hidden" aria-hidden="true"></div>
+
+    <!-- Left Sidebar (252px fixed on desktop, collapsible, drawer on mobile) -->
+    <aside id="app-sidebar" class="fixed lg:sticky top-0 left-0 z-40 h-screen overflow-y-auto w-[252px] bg-card-bg border-r border-default-border flex flex-col justify-between shrink-0 -translate-x-full lg:translate-x-0 transition-transform duration-surface-enter ease-surface-enter">
+      <div>
+        <!-- Brand & Business Selector -->
+        <div class="p-xl border-b border-default-border flex flex-col gap-lg">
+          <div class="flex items-center justify-between gap-sm">
+            <a href="#" class="flex items-center gap-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue rounded">
+              <div class="w-[36px] h-[36px] rounded bg-brand-blue text-light-on-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">flight_takeoff</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-headline text-headline-md text-primary-text leading-tight" data-design-text-token="headline-md">BizMate</span>
+                <span class="font-caption text-caption text-secondary-text" data-design-text-token="caption">Business Control</span>
+              </div>
+            </a>
+            <button id="sidebar-close-btn" type="button" aria-label="Close navigation menu" class="lg:hidden inline-flex items-center justify-center w-[32px] h-[32px] rounded text-secondary-text hover:bg-secondary-bg">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+            </button>
+          </div>
+
+          <!-- Business Selector -->
+          <div class="relative">
+            <button id="business-selector-btn" type="button" aria-expanded="false" class="w-full flex items-center justify-between gap-sm px-md py-sm rounded bg-secondary-bg border border-light-blue-border hover:border-brand-blue transition-colors duration-state-change text-left">
+              <div class="min-w-0">
+                <p class="font-label text-label-md text-primary-text truncate" id="active-business-name" data-design-text-token="label-md">Dhaka Tech &amp; Mart</p>
+                <p class="font-caption text-caption text-secondary-text truncate" data-design-text-token="caption">Retail · BDT (৳)</p>
+              </div>
+              <span class="material-symbols-outlined text-[18px] text-secondary-text shrink-0" aria-hidden="true">unfold_more</span>
+            </button>
+            <div id="business-selector-menu" hidden class="absolute left-0 right-0 mt-xs bg-card-bg border border-default-border rounded-lg shadow-md py-xs z-50">
+              <button type="button" data-biz="Dhaka Tech &amp; Mart" class="biz-option w-full px-md py-sm text-left hover:bg-secondary-bg flex items-center justify-between">
+                <span class="font-label text-label-md text-primary-text" data-design-text-token="label-md">Dhaka Tech &amp; Mart</span>
+                <span class="material-symbols-outlined text-[16px] text-light-on-primary-container" aria-hidden="true">check</span>
+              </button>
+              <button type="button" data-biz="Chattogram Wholesale" class="biz-option w-full px-md py-sm text-left hover:bg-secondary-bg flex items-center justify-between">
+                <span class="font-label text-label-md text-secondary-text" data-design-text-token="label-md">Chattogram Wholesale</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Primary Navigation -->
+        <nav aria-label="Main navigation" class="p-md flex flex-col gap-xs">
+          <a href="#dashboard" data-nav-tab="dashboard" aria-current="page" class="nav-tab-link flex items-center gap-md px-md py-md rounded bg-light-primary-container text-light-on-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Dashboard</span>
+          </a>
+          <a href="#finance" data-nav-tab="finance" class="nav-tab-link flex items-center gap-md px-md py-md rounded text-secondary-text hover:bg-secondary-bg hover:text-primary-text transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">receipt_long</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Finance &amp; Invoices</span>
+          </a>
+          <a href="#inventory" data-nav-tab="inventory" class="nav-tab-link flex items-center gap-md px-md py-md rounded text-secondary-text hover:bg-secondary-bg hover:text-primary-text transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">inventory_2</span>
+            <span class="font-label text-label-lg truncate" data-design-text-token="label-lg">Inventory Management</span>
+          </a>
+          <a href="#pricing" data-nav-tab="pricing" class="nav-tab-link flex items-center gap-md px-md py-md rounded text-secondary-text hover:bg-secondary-bg hover:text-primary-text transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">calculate</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Pricing Calculator</span>
+          </a>
+          <a href="#sales" data-nav-tab="sales" class="nav-tab-link flex items-center gap-md px-md py-md rounded text-secondary-text hover:bg-secondary-bg hover:text-primary-text transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">trending_up</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Sales &amp; Leads</span>
+          </a>
+          <a href="#support" data-nav-tab="support" class="nav-tab-link flex items-center gap-md px-md py-md rounded text-secondary-text hover:bg-secondary-bg hover:text-primary-text transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">support_agent</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Customer Support</span>
+          </a>
+          <a href="#notifications" class="flex items-center justify-between gap-md px-md py-md rounded text-secondary-text hover:bg-secondary-bg hover:text-primary-text transition-colors duration-state-change">
+            <div class="flex items-center gap-md">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Notifications</span>
+            </div>
+            <!-- COMPONENT: badge-numeric -->
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-6 h-6 px-sm rounded-full bg-light-primary text-light-on-primary tabular-nums">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">4</span>
+            </span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Bottom Navigation -->
+      <div class="p-md border-t border-default-border flex flex-col gap-xs">
+        <a href="#settings" class="flex items-center gap-md px-md py-sm rounded text-secondary-text hover:bg-secondary-bg hover:text-primary-text transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Settings</span>
+        </a>
+        <a href="#help" class="flex items-center gap-md px-md py-sm rounded text-secondary-text hover:bg-secondary-bg hover:text-primary-text transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">help</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Help &amp; Support</span>
+        </a>
+        <div class="mt-xs pt-sm border-t border-default-border flex items-center justify-between gap-sm px-sm">
+          <div class="flex items-center gap-md min-w-0">
+            <div class="w-8 h-8 rounded-full bg-light-blue-surface text-light-on-primary-container flex items-center justify-center shrink-0">
+              <span class="font-label text-label-md" data-design-text-token="label-md">TA</span>
+            </div>
+            <div class="min-w-0">
+              <p class="font-label text-label-md text-primary-text truncate" data-design-text-token="label-md">Tanvir Ahmed</p>
+              <p class="font-caption text-caption text-secondary-text truncate" data-design-text-token="caption">Owner</p>
+            </div>
+          </div>
+          <button type="button" aria-label="Logout" class="inline-flex items-center justify-center w-8 h-8 rounded text-secondary-text hover:bg-danger-surface hover:text-on-danger-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">logout</span>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 min-w-0 flex flex-col">
+
+      <!-- Sticky Top Navigation Bar -->
+      <header class="sticky top-0 z-20 h-16 bg-card-bg border-b border-default-border px-lg lg:px-4xl flex items-center justify-between gap-lg">
+        <div class="flex items-center gap-md min-w-0">
+          <button id="sidebar-open-btn" type="button" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-default-border text-secondary-text hover:bg-secondary-bg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+          <div class="flex items-center gap-sm min-w-0">
+            <span id="breadcrumb-module" class="font-label text-label-md text-secondary-text hidden sm:inline" data-design-text-token="label-md">Dashboard</span>
+            <span class="text-muted-text hidden sm:inline" aria-hidden="true">/</span>
+            <span id="breadcrumb-page" class="font-title text-title-md text-primary-text truncate" data-design-text-token="title-md">Business Overview</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-md">
+          <!-- Global Search -->
+          <div class="hidden md:block w-[280px]">
+            <!-- COMPONENT: input-field-search -->
+            <label data-component-id="input-field-search" data-component-type="input-field" data-component-variant="search" class="flex flex-col">
+              <span class="sr-only font-label text-label-md" data-design-text-token="label-md">Global Search</span>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined text-[18px] text-secondary-text absolute left-md pointer-events-none" aria-hidden="true">search</span>
+                <input type="search" placeholder="Search invoices, SKUs, leads..." class="w-full h-10 pl-10 pr-lg rounded bg-secondary-bg border border-default-border font-body text-body-sm text-primary-text placeholder:text-muted-text focus:bg-card-bg focus:border-brand-blue focus:ring-2 focus:ring-light-blue-surface focus:outline-none transition-colors duration-state-change">
+              </div>
+            </label>
+          </div>
+
+          <!-- Quick Add Button + Dropdown -->
+          <div class="relative">
+            <!-- COMPONENT: button-with-icon -->
+            <button id="quick-add-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" aria-expanded="false" class="inline-flex items-center justify-center gap-xs h-10 px-lg rounded bg-light-primary text-light-on-primary hover:bg-secondary-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue focus-visible:ring-offset-2 transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+              <span class="font-label text-label-md hidden sm:inline" data-design-text-token="label-md">Quick Add</span>
+            </button>
+            <div id="quick-add-menu" hidden class="absolute right-0 mt-xs w-[210px] bg-card-bg border border-default-border rounded-lg shadow-md py-xs z-50">
+              <a href="#create-invoice" class="flex items-center gap-md px-lg py-sm hover:bg-secondary-bg text-primary-text">
+                <span class="material-symbols-outlined text-[18px] text-light-on-primary-container" aria-hidden="true">receipt_long</span>
+                <span class="font-label text-label-md" data-design-text-token="label-md">Create Invoice</span>
+              </a>
+              <a href="#add-product" class="flex items-center gap-md px-lg py-sm hover:bg-secondary-bg text-primary-text">
+                <span class="material-symbols-outlined text-[18px] text-light-on-primary-container" aria-hidden="true">inventory_2</span>
+                <span class="font-label text-label-md" data-design-text-token="label-md">Add Product</span>
+              </a>
+              <a href="#add-lead" class="flex items-center gap-md px-lg py-sm hover:bg-secondary-bg text-primary-text">
+                <span class="material-symbols-outlined text-[18px] text-light-on-primary-container" aria-hidden="true">person_add</span>
+                <span class="font-label text-label-md" data-design-text-token="label-md">Add Lead</span>
+              </a>
+              <a href="#log-complaint" class="flex items-center gap-md px-lg py-sm hover:bg-secondary-bg text-primary-text">
+                <span class="material-symbols-outlined text-[18px] text-light-on-primary-container" aria-hidden="true">support_agent</span>
+                <span class="font-label text-label-md" data-design-text-token="label-md">Log Complaint</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Notification Bell -->
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Notifications" class="relative inline-flex items-center justify-center w-10 h-10 rounded bg-card-bg border border-default-border text-secondary-text hover:bg-secondary-bg hover:text-primary-text hover:border-light-blue-border focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
+            <!-- COMPONENT: badge-dot -->
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Unread notifications" class="absolute top-2 right-2 inline-block w-sm h-sm rounded-full bg-brand-blue"></span>
+          </button>
+
+          <!-- User Avatar -->
+          <button type="button" aria-label="User profile menu" class="hidden sm:inline-flex items-center gap-sm pl-xs pr-sm py-xs rounded-full border border-default-border hover:bg-secondary-bg transition-colors duration-state-change">
+            <span class="w-8 h-8 rounded-full bg-light-blue-surface text-light-on-primary-container flex items-center justify-center font-label text-label-sm" data-design-text-token="label-sm">TA</span>
+            <span class="material-symbols-outlined text-[18px] text-secondary-text" aria-hidden="true">expand_more</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Dashboard Content -->
+      <main class="flex-1 p-lg md:p-2xl lg:p-4xl max-w-[1440px] w-full mx-auto flex flex-col gap-2xl lg:gap-4xl">
+
+        <div id="view-dashboard" data-module-view="dashboard" class="flex flex-col gap-2xl lg:gap-4xl">
+        <!-- Page Greeting & Controls -->
+        <section class="flex flex-col md:flex-row md:items-center md:justify-between gap-lg">
+          <div class="flex flex-col gap-xs">
+            <h1 class="font-display text-display-sm text-primary-text text-balance" data-design-text-token="display-sm">Good Morning, Welcome Back!</h1>
+            <p class="font-body text-body-md text-secondary-text text-pretty" data-design-text-token="body-md">Here&#39;s what&#39;s happening with your business today.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-md">
+            <div class="relative">
+              <button id="date-filter-btn" type="button" class="inline-flex items-center gap-sm h-10 px-lg rounded bg-card-bg border border-default-border text-primary-text hover:bg-secondary-bg hover:border-light-blue-border transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px] text-secondary-text" aria-hidden="true">calendar_today</span>
+                <span id="date-filter-label" class="font-label text-label-md" data-design-text-token="label-md">Last 30 Days</span>
+                <span class="material-symbols-outlined text-[18px] text-secondary-text" aria-hidden="true">expand_more</span>
+              </button>
+            </div>
+            <!-- COMPONENT: button-primary -->
+            <button id="dashboard-create-invoice-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-sm h-10 px-lg rounded bg-light-primary text-light-on-primary hover:bg-secondary-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue focus-visible:ring-offset-2 transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_circle</span>
+              <span class="font-label text-label-md" data-design-text-token="label-md">Create Invoice</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- 6 KPI Cards Grid -->
+        <section aria-label="Key business metrics" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-xl items-stretch">
+
+          <!-- KPI 1: Total Revenue -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-card-bg border border-default-border rounded-lg p-2xl shadow-sm flex flex-col justify-between gap-lg">
+            <header class="flex items-center justify-between gap-md">
+              <div class="flex items-center gap-md">
+                <div class="w-4xl h-4xl rounded bg-light-blue-surface text-light-on-primary-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">payments</span>
+                </div>
+                <h2 class="font-title text-title-md text-secondary-text" data-design-text-token="title-md">Total Revenue</h2>
+              </div>
+              <span class="inline-flex items-center px-sm py-xs rounded-full bg-success-surface text-on-success-surface font-label text-label-sm shrink-0" data-design-text-token="label-sm">+14.2%</span>
+            </header>
+            <div class="flex flex-col gap-xs">
+              <p class="font-kpi text-kpi-lg text-primary-text tabular-nums" data-design-text-token="kpi-lg">৳12,48,500</p>
+              <p class="font-body text-body-sm text-secondary-text" data-design-text-token="body-sm">Collected across 84 paid invoices this month</p>
+            </div>
+          </article>
+
+          <!-- KPI 2: Outstanding Payments -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-card-bg border border-default-border rounded-lg p-2xl shadow-sm flex flex-col justify-between gap-lg">
+            <header class="flex items-center justify-between gap-md">
+              <div class="flex items-center gap-md">
+                <div class="w-4xl h-4xl rounded bg-light-blue-surface text-light-on-primary-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">account_balance_wallet</span>
+                </div>
+                <h2 class="font-title text-title-md text-secondary-text" data-design-text-token="title-md">Outstanding Payments</h2>
+              </div>
+              <span class="inline-flex items-center px-sm py-xs rounded-full bg-info-surface text-on-info-surface font-label text-label-sm shrink-0" data-design-text-token="label-sm">21 Unpaid</span>
+            </header>
+            <div class="flex flex-col gap-xs">
+              <p class="font-kpi text-kpi-lg text-primary-text tabular-nums" data-design-text-token="kpi-lg">৳2,15,800</p>
+              <p class="font-body text-body-sm text-secondary-text" data-design-text-token="body-sm">Includes ৳68,400 overdue across 12 B2B buyers</p>
+            </div>
+          </article>
+
+          <!-- KPI 3: Overdue Invoices -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-card-bg border border-default-border rounded-lg p-2xl shadow-sm flex flex-col justify-between gap-lg">
+            <header class="flex items-center justify-between gap-md">
+              <div class="flex items-center gap-md">
+                <div class="w-4xl h-4xl rounded bg-light-blue-surface text-light-on-primary-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">event_busy</span>
+                </div>
+                <h2 class="font-title text-title-md text-secondary-text" data-design-text-token="title-md">Overdue Invoices</h2>
+              </div>
+              <span class="inline-flex items-center px-sm py-xs rounded-full bg-danger-surface text-on-danger-surface font-label text-label-sm shrink-0" data-design-text-token="label-sm">3 Overdue</span>
+            </header>
+            <div class="flex flex-col gap-xs">
+              <p class="font-kpi text-kpi-lg text-primary-text tabular-nums" data-design-text-token="kpi-lg">৳68,400</p>
+              <p class="font-body text-body-sm text-secondary-text" data-design-text-token="body-sm">Rahman Electronics &amp; 2 others past due</p>
+            </div>
+          </article>
+
+          <!-- KPI 4: Total Inventory Value -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-card-bg border border-default-border rounded-lg p-2xl shadow-sm flex flex-col justify-between gap-lg">
+            <header class="flex items-center justify-between gap-md">
+              <div class="flex items-center gap-md">
+                <div class="w-4xl h-4xl rounded bg-light-blue-surface text-light-on-primary-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">inventory_2</span>
+                </div>
+                <h2 class="font-title text-title-md text-secondary-text" data-design-text-token="title-md">Total Inventory Value</h2>
+              </div>
+              <span class="inline-flex items-center px-sm py-xs rounded-full bg-warning-surface text-on-warning-surface font-label text-label-sm shrink-0" data-design-text-token="label-sm">17 Low Stock</span>
+            </header>
+            <div class="flex flex-col gap-xs">
+              <p class="font-kpi text-kpi-lg text-primary-text tabular-nums" data-design-text-token="kpi-lg">৳9,64,200</p>
+              <p class="font-body text-body-sm text-secondary-text" data-design-text-token="body-sm">1,840 units across 312 active SKUs</p>
+            </div>
+          </article>
+
+          <!-- KPI 5: Active Leads -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-card-bg border border-default-border rounded-lg p-2xl shadow-sm flex flex-col justify-between gap-lg">
+            <header class="flex items-center justify-between gap-md">
+              <div class="flex items-center gap-md">
+                <div class="w-4xl h-4xl rounded bg-light-blue-surface text-light-on-primary-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">group_add</span>
+                </div>
+                <h2 class="font-title text-title-md text-secondary-text" data-design-text-token="title-md">Active Leads</h2>
+              </div>
+              <span class="inline-flex items-center px-sm py-xs rounded-full bg-success-surface text-on-success-surface font-label text-label-sm shrink-0" data-design-text-token="label-sm">+6 This Week</span>
+            </header>
+            <div class="flex flex-col gap-xs">
+              <p class="font-kpi text-kpi-lg text-primary-text tabular-nums" data-design-text-token="kpi-lg">27</p>
+              <p class="font-body text-body-sm text-secondary-text" data-design-text-token="body-sm">Pipeline value: ৳4,85,000 (4 due today)</p>
+            </div>
+          </article>
+
+          <!-- KPI 6: Open Complaints -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-card-bg border border-default-border rounded-lg p-2xl shadow-sm flex flex-col justify-between gap-lg">
+            <header class="flex items-center justify-between gap-md">
+              <div class="flex items-center gap-md">
+                <div class="w-4xl h-4xl rounded bg-light-blue-surface text-light-on-primary-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">support_agent</span>
+                </div>
+                <h2 class="font-title text-title-md text-secondary-text" data-design-text-token="title-md">Open Complaints</h2>
+              </div>
+              <span class="inline-flex items-center px-sm py-xs rounded-full bg-danger-surface text-on-danger-surface font-label text-label-sm shrink-0" data-design-text-token="label-sm">2 Urgent</span>
+            </header>
+            <div class="flex flex-col gap-xs">
+              <p class="font-kpi text-kpi-lg text-primary-text tabular-nums" data-design-text-token="kpi-lg">4</p>
+              <p class="font-body text-body-sm text-secondary-text" data-design-text-token="body-sm">Avg. first response time: 2.4 hours</p>
+            </div>
+          </article>
+
+        </section>
+
+        <!-- Analytics Charts Section (2x2 Grid) -->
+        <section aria-label="Business analytics" class="grid grid-cols-1 lg:grid-cols-2 gap-xl items-stretch">
+
+          <!-- Chart 1: Monthly Revenue Line Chart -->
+          <article class="bg-card-bg border border-default-border rounded-lg p-2xl shadow-sm flex flex-col gap-lg">
+            <header class="flex items-center justify-between gap-md">
+              <div>
+                <h2 class="font-headline text-headline-md text-primary-text" data-design-text-token="headline-md">Monthly Revenue</h2>
+                <p class="font-body text-body-sm text-secondary-text" data-design-text-token="body-sm">Jul – Dec 2026 collected cash flow (BDT)</p>
+              </div>
+              <div class="flex items-center gap-md shrink-0">
+                <span class="hidden sm:inline-flex items-center gap-xs font-caption text-caption text-secondary-text" data-design-text-token="caption">
+                  <span class="w-sm h-sm rounded-full bg-brand-blue inline-block"></span> Collected
+                </span>
+                <span class="inline-flex items-center px-sm py-xs rounded-full bg-light-blue-surface text-light-on-primary-container font-label text-label-sm tabular-nums" data-design-text-token="label-sm">Peak: ৳12.48L</span>
+              </div>
+            </header>
+            <div class="w-full pt-sm">
+              <svg viewBox="0 0 520 210" class="w-full h-auto overflow-visible" role="img" aria-label="Monthly Revenue Line Chart showing growth from 7.8L in July to 12.48L in December">
+                <defs>
+                  <linearGradient id="revAreaGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.20"></stop>
+                    <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0.0"></stop>
+                  </linearGradient>
+                </defs>
+                <!-- Gridlines -->
+                <line x1="52" y1="20" x2="500" y2="20" stroke="#E2E8F0" stroke-dasharray="4 4"></line>
+                <line x1="52" y1="65" x2="500" y2="65" stroke="#E2E8F0" stroke-dasharray="4 4"></line>
+                <line x1="52" y1="110" x2="500" y2="110" stroke="#E2E8F0" stroke-dasharray="4 4"></line>
+                <line x1="52" y1="155" x2="500" y2="155" stroke="#E2E8F0"></line>
+                <!-- Y-axis labels -->
+                <text x="44" y="24" text-anchor="end" fill="#475569" font-size="12" font-family="Inter, sans-serif">৳14L</text>
+                <text x="44" y="69" text-anchor="end" fill="#475569" font-size="12" font-family="Inter, sans-serif">৳11L</text>
+                <text x="44" y="114" text-anchor="end" fill="#475569" font-size="12" font-family="Inter, sans-serif">৳8L</text>
+                <text x="44" y="159" text-anchor="end" fill="#475569" font-size="12" font-family="Inter, sans-serif">৳5L</text>
+                <!-- Area -->
+                <path d="M 68 114 L 150 102 L 232 88 L 314 95 L 396 62 L 478 38 L 478 155 L 68 155 Z" fill="url(#revAreaGrad)"></path>
+                <!-- Line -->
+                <path d="M 68 114 L 150 102 L 232 88 L 314 95 L 396 62 L 478 38" fill="none" stroke="#0EA5E9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                <!-- Data Points -->
+                <circle cx="68" cy="114" r="4" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"></circle>
+                <circle cx="150" cy="102" r="4" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"></circle>
+                <circle cx="232" cy="88" r="4" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"></circle>
+                <circle cx="314" cy="95" r="4" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"></circle>
+                <circle cx="396" cy="62" r="4" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"></circle>
+                <circle cx="478" cy="38" r="5" fill="#0EA5E9" stroke="#FFFFFF" stroke-width="2"></circle>
+                <!-- X-axis labels -->
+                <text x="68" y="182" text-anchor="middle" fill="#475569" font-size="12" font-family="Inter, sans-serif">Jul</text>
+                <text x="150" y="182" text-anchor="middle" fill="#475569" font-size="12" font-family="Inter, sans-serif">Aug</text>
+                <text x="232" y="182" text-anchor="middle" fill="#475569" font-size="12" font-family="Inter, sans-serif">Sep</text>
+                <text x="314" y="182" text-anchor="middle" fill="#475569" font-size="12" font-family="Inter, sans-serif">Oct</text>
+                <text x="396" y="182" text-anchor="middle" fill="#475569" font-size="12" font-family="Inter, sans-serif">Nov</text>
+                <text x="478" y="182" text-anchor="middle" fill="#0F172A" font-weight="600" font-size="12" font-family="Inter, sans-serif">Dec</text>
+              </svg>
+            </div>
+          </article>
+
+          <!-- Chart 2: Sales Performance Bar Chart -->
+          <article class="bg-card-bg border border-default-border rounded-lg p-2xl shadow-sm flex flex-col gap-lg">
+            <header class="flex items-center justify-between gap-md">
+              <div>
+                <h2 class="font-headline text-headline-md text-primary-text" data-design-text-token="headline-md">Sales Performance</h2>
+                <p class="font-body text-body-sm text-secondary-text" data-design-text-token="body-sm">Weekly invoiced vs. target (BDT)</p>
+              </div>
+              <div class="flex items-center gap-md shrink-0">
+                <span class="inline-flex items-center gap-xs font-caption text-caption text-secondary-text" data-design-text-token="caption">
+                  <span class="w-sm h-sm rounded-sm bg-brand-blue inline-block"></span> Actual
+                </span>
+                <span class="inline-flex items-center gap-xs font-caption text-caption text-secondary-text" data-design-text-token="caption">
+                  <span class="w-sm h-sm rounded-sm bg-light-blue-border inline-block"></span> Target
+                </span>
+              </div>
+            </header>
+            <div class="w-full pt-sm">
+              <svg viewBox="0 0 520 210" class="w-full h-auto overflow-visible" role="img" aria-label="Sales Performance Bar Chart comparing actual sales to target across 4 weeks">
+                <line x1="52" y1="20" x2="500" y2="20" stroke="#E2E8F0" stroke-dasharray="4 4"></line>
+                <line x1="52" y1="65" x2="500" y2="65" stroke="#E2E8F0" stroke-dasharray="4 4"></line>
+                <line x1="52" y1="110" x2="500" y2="110" stroke="#E2E8F0" stroke-dasharray="4 4"></line>
+                <line x1="52" y1="155" x2="500" y2="155" stroke="#E2E8F0"></line>
+                <text x="44" y="24" text-anchor="end" fill="#475569" font-size="12" font-family="Inter, sans-serif">৳4L</text>
+                <text x="44" y="69" text-anchor="end" fill="#475569" font-size="12" font-family="Inter, sans-serif">৳3L</text>
+                <text x="44" y="114" text-anchor="end" fill="#475569" font-size="12" font-family="Inter, sans-serif">৳2L</text>
+                <text x="44" y="159" text-anchor="end" fill="#475569" font-size="12" font-family="Inter, sans-serif">৳1L</text>
+                <!-- Week 1 -->
+                <rect x="84" y="60" width="26" height="95" rx="4" fill="#0EA5E9"></rect>
+                <rect x="116" y="72" width="26" height="83" rx="4" fill="#BAE6FD"></rect>
+                <text x="113" y="182" text-anchor="middle" fill="#475569" font-size="12" font-family="Inter, sans-serif">Week 1</text>
+                <!-- Week 2 -->
+                <rect x="194" y="48" width="26" height="107" rx="4" fill="#0EA5E9"></rect>
+                <rect x="226" y="65" width="26" height="90" rx="4" fill="#BAE6FD"></rect>
+                <text x="223" y="182" text-anchor="middle" fill="#475569" font-size="12" font-family="Inter, sans-serif">Week 2</text>
+                <!-- Week 3 -->
+                <rect x="304" y="78" width="26" height="77" rx="4" fill="#0EA5E9"></rect>
+                <rect x="336" y="65" width="26" height="90" rx="4" fill="#BAE6FD"></rect>
+                <text x="333" y="182" text-anchor="middle" fill="#475569" font-size="12" font-family="Inter, sans-serif">Week 3</text>
+                <!-- Week 4 -->
+                <rect x="414" y="34" width="26" height="121" rx="4" fill="#0284C7"></rect>
+                <rect x="446" y="55" width="26" height="100" rx="4" fill="#BAE6FD"></rect>
+                <text x="443" y="182" text-anchor="middle" fill="#0F172A" font-weight="600" font-size="12" font-family="Inter, sans-serif">Week 4</text>
+              </svg>
+            </div>
+          </article>
+
+          <!-- Chart 3: Payment Status Donut Chart -->
+          <article class="bg-card-bg border border-default-border rounded-lg p-2xl shadow-sm flex flex-col justify-between gap-lg">
+            <header class="flex items-center justify-between gap-md">
+              <div>
+                <h2 class="font-headline text-headline-md text-primary-text" data-design-text-token="headline-md">Payment Status</h2>
+                <p class="font-body text-body-sm text-secondary-text" data-design-text-token="body-sm">Breakdown of 105 issued invoices (৳14,64,300)</p>
+              </div>
+              <a href="#finance" class="font-label text-label-md text-light-on-primary-container hover:underline shrink-0" data-design-text-token="label-md">View Invoices</a>
+            </header>
+            <div class="flex flex-col sm:flex-row items-center gap-2xl py-sm">
+              <div class="relative w-[160px] h-[160px] shrink-0">
+                <svg viewBox="0 0 160 160" class="w-full h-full -rotate-90" role="img" aria-label="Payment Status Donut Chart: 80% Paid (84), 17% Pending (18), 3% Overdue (3)">
+                  <circle cx="80" cy="80" r="60" fill="none" stroke="#E2E8F0" stroke-width="20"></circle>
+                  <!-- Paid 80% (84/105, circumference ~377) -> 301.6 -->
+                  <circle cx="80" cy="80" r="60" fill="none" stroke="#16A34A" stroke-width="20" stroke-dasharray="301.6 377" stroke-dashoffset="0"></circle>
+                  <!-- Pending / Partial 17% (18/105) -> 64.1 -->
+                  <circle cx="80" cy="80" r="60" fill="none" stroke="#0284C7" stroke-width="20" stroke-dasharray="64.1 377" stroke-dashoffset="-301.6"></circle>
+                  <!-- Overdue 3% (3/105) -> 11.3 -->
+                  <circle cx="80" cy="80" r="60" fill="none" stroke="#DC2626" stroke-width="20" stroke-dasharray="11.3 377" stroke-dashoffset="-365.7"></circle>
+                </svg>
+                <div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+                  <span class="font-kpi text-headline-md text-primary-text tabular-nums" data-design-text-token="headline-md">105</span>
+                  <span class="font-caption text-caption text-secondary-text" data-design-text-token="caption">Invoices</span>
+                </div>
+              </div>
+              <div class="flex-1 w-full flex flex-col gap-md">
+                <div class="flex items-center justify-between gap-md">
+                  <div class="flex items-center gap-sm">
+                    <span class="w-md h-md rounded-full bg-success inline-block shrink-0"></span>
+                    <span class="font-body text-body-md text-primary-text" data-design-text-token="body-md">Paid (84)</span>
+                  </div>
+                  <span class="font-label text-label-md text-primary-text tabular-nums" data-design-text-token="label-md">80% · ৳12,48,500</span>
+                </div>
+                <div class="flex items-center justify-between gap-md">
+                  <div class="flex items-center gap-sm">
+                    <span class="w-md h-md rounded-full bg-info inline-block shrink-0"></span>
+                    <span class="font-body text-body-md text-primary-text" data-design-text-token="body-md">Pending / Partial (18)</span>
+                  </div>
+                  <span class="font-label text-label-md text-primary-text tabular-nums" data-design-text-token="label-md">17% · ৳1,47,400</span>
+                </div>
+                <div class="flex items-center justify-between gap-md">
+                  <div class="flex items-center gap-sm">
+                    <span class="w-md h-md rounded-full bg-danger inline-block shrink-0"></span>
+                    <span class="font-body text-body-md text-primary-text" data-design-text-token="body-md">Overdue (3)</span>
+                  </div>
+                  <span class="font-label text-label-md text-primary-text tabular-nums" data-design-text-token="label-md">3% · ৳68,400</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Chart 4: Inventory Stock Distribution -->
+          <article class="bg-card-bg border border-default-border rounded-lg p-2xl shadow-sm flex flex-col justify-between gap-lg">
+            <header class="flex items-center justify-between gap-md">
+              <div>
+                <h2 class="font-headline text-headline-md text-primary-text" data-design-text-token="headline-md">Inventory Stock Distribution</h2>
+                <p class="font-body text-body-sm text-secondary-text" data-design-text-token="body-sm">Health across 312 catalog SKUs</p>
+              </div>
+              <a href="#inventory" class="font-label text-label-md text-light-on-primary-container hover:underline shrink-0" data-design-text-token="label-md">Manage Stock</a>
+            </header>
+            <div class="flex flex-col gap-lg py-sm">
+              <div class="flex flex-col gap-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-label text-label-md text-primary-text" data-design-text-token="label-md">In Stock (Healthy)</span>
+                  <span class="font-label text-label-md text-primary-text tabular-nums" data-design-text-token="label-md">295 SKUs (94.6%)</span>
+                </div>
+                <div class="w-full h-md rounded-full bg-secondary-bg overflow-hidden">
+                  <div class="h-full bg-success rounded-full w-[94.6%]"></div>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-label text-label-md text-primary-text" data-design-text-token="label-md">Low Stock (Below Minimum)</span>
+                  <span class="font-label text-label-md text-primary-text tabular-nums" data-design-text-token="label-md">12 SKUs (3.8%)</span>
+                </div>
+                <div class="w-full h-md rounded-full bg-secondary-bg overflow-hidden">
+                  <div class="h-full bg-warning rounded-full w-[3.8%] min-w-[8px]"></div>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-label text-label-md text-primary-text" data-design-text-token="label-md">Out of Stock (Critical)</span>
+                  <span class="font-label text-label-md text-primary-text tabular-nums" data-design-text-token="label-md">5 SKUs (1.6%)</span>
+                </div>
+                <div class="w-full h-md rounded-full bg-secondary-bg overflow-hidden">
+                  <div class="h-full bg-danger rounded-full w-[1.6%] min-w-2"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </section>
+
+        <!-- Needs Your Attention & Recent Activities -->
+        <section class="grid grid-cols-1 xl:grid-cols-12 gap-xl items-stretch">
+
+          <!-- Business Alerts: Needs Your Attention -->
+          <article class="xl:col-span-7 bg-card-bg border border-default-border rounded-lg p-2xl shadow-sm flex flex-col gap-lg">
+            <header class="flex items-center justify-between gap-md">
+              <div>
+                <h2 class="font-headline text-headline-md text-primary-text" data-design-text-token="headline-md">Needs Your Attention</h2>
+                <p class="font-body text-body-sm text-secondary-text" data-design-text-token="body-sm">Priority actions across finance, stock, sales, and support</p>
+              </div>
+              <span class="inline-flex items-center px-sm py-xs rounded-full bg-danger-surface text-on-danger-surface font-label text-label-sm shrink-0" data-design-text-token="label-sm">4 Alerts</span>
+            </header>
+
+            <div class="flex flex-col gap-md">
+              <!-- Alert 1 -->
+              <div class="p-lg rounded-lg bg-danger-surface/35 border border-danger-surface flex flex-col sm:flex-row sm:items-center justify-between gap-md">
+                <div class="flex items-start gap-md">
+                  <div class="w-4xl h-4xl rounded bg-danger-surface text-on-danger-surface flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">receipt_long</span>
+                  </div>
+                  <div class="flex flex-col gap-xs">
+                    <div class="flex flex-wrap items-center gap-sm">
+                      <h3 class="font-title text-title-md text-primary-text" data-design-text-token="title-md">3 invoices are overdue</h3>
+                      <span class="inline-flex items-center px-sm py-xs rounded-full bg-danger-surface text-on-danger-surface font-label text-label-sm" data-design-text-token="label-sm">Overdue</span>
+                    </div>
+                    <p class="font-body text-body-sm text-secondary-text" data-design-text-token="body-sm">৳68,400 unpaid past due date from Rahman Electronics and 2 others.</p>
+                  </div>
+                </div>
+                <a href="#finance" class="inline-flex items-center justify-center h-9 px-lg rounded bg-card-bg border border-light-blue-border text-light-on-primary-container hover:bg-light-primary-container font-label text-label-md shrink-0 transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">View Details</span>
+                </a>
+              </div>
+
+              <!-- Alert 2 -->
+              <div class="p-lg rounded-lg bg-warning-surface/35 border border-warning-surface flex flex-col sm:flex-row sm:items-center justify-between gap-md">
+                <div class="flex items-start gap-md">
+                  <div class="w-4xl h-4xl rounded bg-warning-surface text-on-warning-surface flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">inventory_2</span>
+                  </div>
+                  <div class="flex flex-col gap-xs">
+                    <div class="flex flex-wrap items-center gap-sm">
+                      <h3 class="font-title text-title-md text-primary-text" data-design-text-token="title-md">17 products need restocking</h3>
+                      <span class="inline-flex items-center px-sm py-xs rounded-full bg-warning-surface text-on-warning-surface font-label text-label-sm" data-design-text-token="label-sm">Low Stock</span>
+                    </div>
+                    <p class="font-body text-body-sm text-secondary-text" data-design-text-token="body-sm">Baseus 20W USB-C Adapter and 16 other SKUs fell below minimum stock.</p>
+                  </div>
+                </div>
+                <a href="#inventory" class="inline-flex items-center justify-center h-9 px-lg rounded bg-card-bg border border-light-blue-border text-light-on-primary-container hover:bg-light-primary-container font-label text-label-md shrink-0 transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">View Details</span>
+                </a>
+              </div>
+
+              <!-- Alert 3 -->
+              <div class="p-lg rounded-lg bg-secondary-bg border border-light-blue-border flex flex-col sm:flex-row sm:items-center justify-between gap-md">
+                <div class="flex items-start gap-md">
+                  <div class="w-4xl h-4xl rounded bg-info-surface text-on-info-surface flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">schedule</span>
+                  </div>
+                  <div class="flex flex-col gap-xs">
+                    <div class="flex flex-wrap items-center gap-sm">
+                      <h3 class="font-title text-title-md text-primary-text" data-design-text-token="title-md">4 leads require follow-up</h3>
+                      <span class="inline-flex items-center px-sm py-xs rounded-full bg-info-surface text-on-info-surface font-label text-label-sm" data-design-text-token="label-sm">Due Today</span>
+                    </div>
+                    <p class="font-body text-body-sm text-secondary-text" data-design-text-token="body-sm">Scheduled calls with Mirpur Gadget Point and 3 interested buyers.</p>
+                  </div>
+                </div>
+                <a href="#sales" class="inline-flex items-center justify-center h-9 px-lg rounded bg-card-bg border border-light-blue-border text-light-on-primary-container hover:bg-light-primary-container font-label text-label-md shrink-0 transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">View Details</span>
+                </a>
+              </div>
+
+              <!-- Alert 4 -->
+              <div class="p-lg rounded-lg bg-danger-surface/35 border border-danger-surface flex flex-col sm:flex-row sm:items-center justify-between gap-md">
+                <div class="flex items-start gap-md">
+                  <div class="w-4xl h-4xl rounded bg-danger-surface text-on-danger-surface flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">report_problem</span>
+                  </div>
+                  <div class="flex flex-col gap-xs">
+                    <div class="flex flex-wrap items-center gap-sm">
+                      <h3 class="font-title text-title-md text-primary-text" data-design-text-token="title-md">2 customer complaints are unresolved</h3>
+                      <span class="inline-flex items-center px-sm py-xs rounded-full bg-danger-surface text-on-danger-surface font-label text-label-sm" data-design-text-token="label-sm">Urgent</span>
+                    </div>
+                    <p class="font-body text-body-sm text-secondary-text" data-design-text-token="body-sm">Delivery delay in Sylhet and damaged item claim awaiting reply.</p>
+                  </div>
+                </div>
+                <a href="#support" class="inline-flex items-center justify-center h-9 px-lg rounded bg-card-bg border border-light-blue-border text-light-on-primary-container hover:bg-light-primary-container font-label text-label-md shrink-0 transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">View Details</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Recent Activities Timeline -->
+          <article class="xl:col-span-5 bg-card-bg border border-default-border rounded-lg p-2xl shadow-sm flex flex-col gap-lg">
+            <header class="flex items-center justify-between gap-md">
+              <div>
+                <h2 class="font-headline text-headline-md text-primary-text" data-design-text-token="headline-md">Recent Activities</h2>
+                <p class="font-body text-body-sm text-secondary-text" data-design-text-token="body-sm">Latest updates across your workspace</p>
+              </div>
+            </header>
+
+            <ol class="relative flex flex-col gap-xl before:absolute before:left-[15px] before:top-4 before:bottom-4 before:w-px before:bg-default-border">
+              <li class="relative flex items-start gap-md">
+                <div class="relative z-10 w-3xl h-3xl rounded-full bg-light-blue-surface text-light-on-primary-container ring-4 ring-card-bg flex items-center justify-center shrink-0 mt-xs">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">description</span>
+                </div>
+                <div class="flex-1 min-w-0">
+                  <div class="flex items-baseline justify-between gap-sm">
+                    <p class="font-label text-label-md text-primary-text" data-design-text-token="label-md">New invoice created</p>
+                    <span class="font-caption text-caption text-secondary-text tabular-nums shrink-0" data-design-text-token="caption">18m ago</span>
+                  </div>
+                  <p class="font-body text-body-sm text-secondary-text mt-xs" data-design-text-token="body-sm">INV-2026-089 for Bengal Gadget House · ৳32,500</p>
+                </div>
+              </li>
+
+              <li class="relative flex items-start gap-md">
+                <div class="relative z-10 w-3xl h-3xl rounded-full bg-success-surface text-on-success-surface ring-4 ring-card-bg flex items-center justify-center shrink-0 mt-xs">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">check_circle</span>
+                </div>
+                <div class="flex-1 min-w-0">
+                  <div class="flex items-baseline justify-between gap-sm">
+                    <p class="font-label text-label-md text-primary-text" data-design-text-token="label-md">Payment received</p>
+                    <span class="font-caption text-caption text-secondary-text tabular-nums shrink-0" data-design-text-token="caption">1h ago</span>
+                  </div>
+                  <p class="font-body text-body-sm text-secondary-text mt-xs" data-design-text-token="body-sm">৳45,000 from Chattogram Traders via bKash Merchant</p>
+                </div>
+              </li>
+
+              <li class="relative flex items-start gap-md">
+                <div class="relative z-10 w-3xl h-3xl rounded-full bg-light-blue-surface text-light-on-primary-container ring-4 ring-card-bg flex items-center justify-center shrink-0 mt-xs">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add_box</span>
+                </div>
+                <div class="flex-1 min-w-0">
+                  <div class="flex items-baseline justify-between gap-sm">
+                    <p class="font-label text-label-md text-primary-text" data-design-text-token="label-md">Product restocked</p>
+                    <span class="font-caption text-caption text-secondary-text tabular-nums shrink-0" data-design-text-token="caption">3h ago</span>
+                  </div>
+                  <p class="font-body text-body-sm text-secondary-text mt-xs" data-design-text-token="body-sm">Anker Soundcore R50i · +60 units added to warehouse</p>
+                </div>
+              </li>
+
+              <li class="relative flex items-start gap-md">
+                <div class="relative z-10 w-3xl h-3xl rounded-full bg-light-blue-surface text-light-on-primary-container ring-4 ring-card-bg flex items-center justify-center shrink-0 mt-xs">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">person_add</span>
+                </div>
+                <div class="flex-1 min-w-0">
+                  <div class="flex items-baseline justify-between gap-sm">
+                    <p class="font-label text-label-md text-primary-text" data-design-text-token="label-md">New lead added</p>
+                    <span class="font-caption text-caption text-secondary-text tabular-nums shrink-0" data-design-text-token="caption">5h ago</span>
+                  </div>
+                  <p class="font-body text-body-sm text-secondary-text mt-xs" data-design-text-token="body-sm">Sadia&#39;s Lifestyle Studio · Est. deal ৳55,000</p>
+                </div>
+              </li>
+
+              <li class="relative flex items-start gap-md">
+                <div class="relative z-10 w-3xl h-3xl rounded-full bg-warning-surface text-on-warning-surface ring-4 ring-card-bg flex items-center justify-center shrink-0 mt-xs">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">feedback</span>
+                </div>
+                <div class="flex-1 min-w-0">
+                  <div class="flex items-baseline justify-between gap-sm">
+                    <p class="font-label text-label-md text-primary-text" data-design-text-token="label-md">Customer complaint submitted</p>
+                    <span class="font-caption text-caption text-secondary-text tabular-nums shrink-0" data-design-text-token="caption">Yesterday</span>
+                  </div>
+                  <p class="font-body text-body-sm text-secondary-text mt-xs" data-design-text-token="body-sm">Ticket TKT-1042 · Courier delay in Sylhet</p>
+                </div>
+              </li>
+            </ol>
+          </article>
+
+        </section>
+        </div><!-- end #view-dashboard -->
+
+        <!-- MODULE 1: FINANCE & INVOICES -->
+        <div id="view-finance" data-module-view="finance" hidden class="flex flex-col gap-2xl">
+          <section class="flex flex-col md:flex-row md:items-center md:justify-between gap-lg">
+            <div class="flex flex-col gap-xs">
+              <h1 class="font-display text-display-sm text-primary-text" data-design-text-token="display-sm">Finance &amp; Invoices</h1>
+              <p class="font-body text-body-md text-secondary-text" data-design-text-token="body-md">Track invoices, highlight overdue balances, and record customer payments in BDT.</p>
+            </div>
+            <button id="toggle-invoice-form-btn" type="button" class="inline-flex items-center justify-center gap-sm h-11 px-xl rounded bg-light-primary text-light-on-primary hover:bg-secondary-blue transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_circle</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Create Invoice</span>
+            </button>
+          </section>
+
+          <!-- Finance Summary Cards -->
+          <section class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-lg">
+            <article class="bg-card-bg border border-default-border rounded-lg p-xl shadow-sm flex flex-col gap-xs">
+              <span class="font-label text-label-md text-secondary-text" data-design-text-token="label-md">Total Invoiced</span>
+              <span id="fin-total-invoiced" class="font-kpi text-kpi-lg text-primary-text tabular-nums" data-design-text-token="kpi-lg">৳14,64,300</span>
+            </article>
+            <article class="bg-card-bg border border-default-border rounded-lg p-xl shadow-sm flex flex-col gap-xs">
+              <span class="font-label text-label-md text-secondary-text" data-design-text-token="label-md">Amount Collected</span>
+              <span id="fin-total-collected" class="font-kpi text-kpi-lg text-success tabular-nums" data-design-text-token="kpi-lg">৳12,48,500</span>
+            </article>
+            <article class="bg-card-bg border border-default-border rounded-lg p-xl shadow-sm flex flex-col gap-xs">
+              <span class="font-label text-label-md text-secondary-text" data-design-text-token="label-md">Outstanding Amount</span>
+              <span id="fin-total-outstanding" class="font-kpi text-kpi-lg text-info tabular-nums" data-design-text-token="kpi-lg">৳2,15,800</span>
+            </article>
+            <article class="bg-card-bg border border-light-blue-border rounded-lg p-xl shadow-sm flex flex-col gap-xs">
+              <span class="font-label text-label-md text-danger" data-design-text-token="label-md">Overdue Amount</span>
+              <span id="fin-total-overdue" class="font-kpi text-kpi-lg text-danger tabular-nums" data-design-text-token="kpi-lg">৳68,400</span>
+            </article>
+          </section>
+
+          <!-- Create Invoice Form (Collapsible) -->
+          <section id="create-invoice-panel" hidden class="bg-card-bg border border-light-blue-border rounded-lg p-2xl shadow-sm flex flex-col gap-lg">
+            <div class="flex items-center justify-between">
+              <h2 class="font-headline text-headline-md text-primary-text" data-design-text-token="headline-md">New Invoice</h2>
+              <button id="close-invoice-form-btn" type="button" class="font-label text-label-md text-secondary-text hover:text-primary-text" data-design-text-token="label-md">Cancel</button>
+            </div>
+            <form id="new-invoice-form" class="grid grid-cols-1 md:grid-cols-4 gap-lg">
+              <label class="flex flex-col gap-xs">
+                <span class="font-label text-label-md text-primary-text" data-design-text-token="label-md">Customer Name</span>
+                <input id="inv-customer" type="text" required placeholder="e.g., Sylhet Digital Store" class="h-11 px-md rounded bg-card-bg border border-default-border font-body text-body-md text-primary-text focus:border-brand-blue focus:ring-2 focus:ring-light-blue-surface focus:outline-none">
+              </label>
+              <label class="flex flex-col gap-xs">
+                <span class="font-label text-label-md text-primary-text" data-design-text-token="label-md">Due Date</span>
+                <input id="inv-due" type="date" required value="2026-12-30" class="h-11 px-md rounded bg-card-bg border border-default-border font-body text-body-md text-primary-text focus:border-brand-blue focus:ring-2 focus:ring-light-blue-surface focus:outline-none">
+              </label>
+              <label class="flex flex-col gap-xs">
+                <span class="font-label text-label-md text-primary-text" data-design-text-token="label-md">Total Amount (৳)</span>
+                <input id="inv-amount" type="number" min="1" required placeholder="25000" class="h-11 px-md rounded bg-card-bg border border-default-border font-body text-body-md text-primary-text focus:border-brand-blue focus:ring-2 focus:ring-light-blue-surface focus:outline-none">
+              </label>
+              <div class="flex items-end">
+                <button type="submit" class="w-full h-11 px-xl rounded bg-light-primary text-light-on-primary hover:bg-secondary-blue font-label text-label-lg transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Save Invoice</span>
+                </button>
+              </div>
+            </form>
+          </section>
+
+          <!-- Invoice Table -->
+          <section class="bg-card-bg border border-default-border rounded-lg overflow-hidden shadow-sm">
+            <div class="p-lg border-b border-default-border flex flex-col sm:flex-row sm:items-center justify-between gap-md">
+              <input id="invoice-search" type="search" placeholder="Search by invoice ID or customer..." class="h-10 px-md rounded bg-secondary-bg border border-default-border font-body text-body-sm text-primary-text placeholder:text-muted-text w-full sm:w-[280px] focus:bg-card-bg focus:border-brand-blue focus:ring-2 focus:ring-light-blue-surface focus:outline-none">
+              <div class="flex flex-wrap items-center gap-xs">
+                <button type="button" data-inv-filter="All" class="inv-filter-btn h-9 px-md rounded bg-light-primary-container text-light-on-primary-container font-label text-label-sm">All</button>
+                <button type="button" data-inv-filter="Overdue" class="inv-filter-btn h-9 px-md rounded bg-secondary-bg text-secondary-text hover:text-primary-text font-label text-label-sm">Overdue</button>
+                <button type="button" data-inv-filter="Pending" class="inv-filter-btn h-9 px-md rounded bg-secondary-bg text-secondary-text hover:text-primary-text font-label text-label-sm">Pending</button>
+                <button type="button" data-inv-filter="Paid" class="inv-filter-btn h-9 px-md rounded bg-secondary-bg text-secondary-text hover:text-primary-text font-label text-label-sm">Paid</button>
+              </div>
+            </div>
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead class="bg-secondary-bg border-b border-default-border">
+                  <tr>
+                    <th class="py-md px-lg font-label text-label-md text-secondary-text" data-design-text-token="label-md">Invoice ID</th>
+                    <th class="py-md px-lg font-label text-label-md text-secondary-text" data-design-text-token="label-md">Customer</th>
+                    <th class="py-md px-lg font-label text-label-md text-secondary-text" data-design-text-token="label-md">Due Date</th>
+                    <th class="py-md px-lg font-label text-label-md text-secondary-text text-right" data-design-text-token="label-md">Total</th>
+                    <th class="py-md px-lg font-label text-label-md text-secondary-text text-right" data-design-text-token="label-md">Owed</th>
+                    <th class="py-md px-lg font-label text-label-md text-secondary-text" data-design-text-token="label-md">Status</th>
+                    <th class="py-md px-lg font-label text-label-md text-secondary-text text-right" data-design-text-token="label-md">Action</th>
+                  </tr>
+                </thead>
+                <tbody id="invoice-table-body" class="divide-y divide-default-border"></tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+
+        <!-- MODULE 2: INVENTORY MANAGEMENT -->
+        <div id="view-inventory" data-module-view="inventory" hidden class="flex flex-col gap-2xl">
+          <section class="flex flex-col md:flex-row md:items-center md:justify-between gap-lg">
+            <div class="flex flex-col gap-xs">
+              <h1 class="font-display text-display-sm text-primary-text" data-design-text-token="display-sm">Inventory Management</h1>
+              <p class="font-body text-body-md text-secondary-text" data-design-text-token="body-md">Monitor stock levels, spot reorder warnings early, and prevent unexpected stockouts.</p>
+            </div>
+            <button id="toggle-product-form-btn" type="button" class="inline-flex items-center justify-center gap-sm h-11 px-xl rounded bg-light-primary text-light-on-primary hover:bg-secondary-blue transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_box</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Add Product</span>
+            </button>
+          </section>
+
+          <!-- Reorder Suggestions Warning Panel -->
+          <section id="reorder-panel" class="bg-warning-surface/40 border border-warning rounded-lg p-xl flex flex-col gap-md">
+            <div class="flex items-center justify-between gap-md">
+              <div class="flex items-center gap-sm">
+                <span class="material-symbols-outlined text-[20px] text-on-warning-surface" aria-hidden="true">warning</span>
+                <h2 class="font-headline text-headline-md text-primary-text" data-design-text-token="headline-md">Reorder Suggestions</h2>
+              </div>
+              <span id="reorder-count-badge" class="inline-flex items-center px-sm py-xs rounded-full bg-warning-surface text-on-warning-surface font-label text-label-sm" data-design-text-token="label-sm">0 Items Need Restock</span>
+            </div>
+            <div id="reorder-list" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-md"></div>
+          </section>
+
+          <!-- Add Product Form (Collapsible) -->
+          <section id="add-product-panel" hidden class="bg-card-bg border border-light-blue-border rounded-lg p-2xl shadow-sm flex flex-col gap-lg">
+            <div class="flex items-center justify-between">
+              <h2 class="font-headline text-headline-md text-primary-text" data-design-text-token="headline-md">Add New Product</h2>
+              <button id="close-product-form-btn" type="button" class="font-label text-label-md text-secondary-text hover:text-primary-text" data-design-text-token="label-md">Cancel</button>
+            </div>
+            <form id="new-product-form" class="grid grid-cols-1 md:grid-cols-5 gap-lg">
+              <label class="flex flex-col gap-xs md:col-span-2">
+                <span class="font-label text-label-md text-primary-text" data-design-text-token="label-md">Product Name</span>
+                <input id="prod-name" type="text" required placeholder="e.g., Xiaomi 10000mAh Power Bank" class="h-11 px-md rounded bg-card-bg border border-default-border font-body text-body-md text-primary-text focus:border-brand-blue focus:ring-2 focus:ring-light-blue-surface focus:outline-none">
+              </label>
+              <label class="flex flex-col gap-xs">
+                <span class="font-label text-label-md text-primary-text" data-design-text-token="label-md">Available Qty</span>
+                <input id="prod-qty" type="number" min="0" required placeholder="25" class="h-11 px-md rounded bg-card-bg border border-default-border font-body text-body-md text-primary-text focus:border-brand-blue focus:ring-2 focus:ring-light-blue-surface focus:outline-none">
+              </label>
+              <label class="flex flex-col gap-xs">
+                <span class="font-label text-label-md text-primary-text" data-design-text-token="label-md">Min Stock Level</span>
+                <input id="prod-min" type="number" min="1" required placeholder="15" class="h-11 px-md rounded bg-card-bg border border-default-border font-body text-body-md text-primary-text focus:border-brand-blue focus:ring-2 focus:ring-light-blue-surface focus:outline-none">
+              </label>
+              <div class="flex items-end">
+                <button type="submit" class="w-full h-11 px-xl rounded bg-light-primary text-light-on-primary hover:bg-secondary-blue font-label text-label-lg">
+                  <span data-design-text-token="label-lg">Save Product</span>
+                </button>
+              </div>
+            </form>
+          </section>
+
+          <!-- Inventory Table -->
+          <section class="bg-card-bg border border-default-border rounded-lg overflow-hidden shadow-sm">
+            <div class="p-lg border-b border-default-border flex flex-col sm:flex-row sm:items-center justify-between gap-md">
+              <input id="inventory-search" type="search" placeholder="Search product name or SKU..." class="h-10 px-md rounded bg-secondary-bg border border-default-border font-body text-body-sm text-primary-text placeholder:text-muted-text w-full sm:w-[280px] focus:bg-card-bg focus:border-brand-blue focus:ring-2 focus:ring-light-blue-surface focus:outline-none">
+              <span class="font-body text-body-sm text-secondary-text" data-design-text-token="body-sm">Click +10 Restock to update stock instantly</span>
+            </div>
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead class="bg-secondary-bg border-b border-default-border">
+                  <tr>
+                    <th class="py-md px-lg font-label text-label-md text-secondary-text" data-design-text-token="label-md">Product</th>
+                    <th class="py-md px-lg font-label text-label-md text-secondary-text" data-design-text-token="label-md">SKU</th>
+                    <th class="py-md px-lg font-label text-label-md text-secondary-text text-right" data-design-text-token="label-md">Available</th>
+                    <th class="py-md px-lg font-label text-label-md text-secondary-text text-right" data-design-text-token="label-md">Min Level</th>
+                    <th class="py-md px-lg font-label text-label-md text-secondary-text text-right" data-design-text-token="label-md">Unit Cost</th>
+                    <th class="py-md px-lg font-label text-label-md text-secondary-text" data-design-text-token="label-md">Status</th>
+                    <th class="py-md px-lg font-label text-label-md text-secondary-text text-right" data-design-text-token="label-md">Action</th>
+                  </tr>
+                </thead>
+                <tbody id="inventory-table-body" class="divide-y divide-default-border"></tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+
+        <!-- MODULE 3: PRICING & PROFITABILITY CALCULATOR -->
+        <div id="view-pricing" data-module-view="pricing" hidden class="flex flex-col gap-2xl">
+          <section class="flex flex-col gap-xs">
+            <h1 class="font-display text-display-sm text-primary-text" data-design-text-token="display-sm">Pricing &amp; Profitability</h1>
+            <p class="font-body text-body-md text-secondary-text" data-design-text-token="body-md">Calculate the profitable selling price and break-even quantity before launching or discounting a product.</p>
+          </section>
+
+          <section class="grid grid-cols-1 lg:grid-cols-12 gap-xl items-start">
+            <!-- Input Panel -->
+            <article class="lg:col-span-6 bg-card-bg border border-default-border rounded-lg p-2xl shadow-sm flex flex-col gap-lg">
+              <h2 class="font-headline text-headline-md text-primary-text" data-design-text-token="headline-md">Cost &amp; Margin Inputs</h2>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-lg">
+                <label class="flex flex-col gap-xs sm:col-span-2">
+                  <span class="font-label text-label-md text-primary-text" data-design-text-token="label-md">Product Name</span>
+                  <input id="calc-product" type="text" value="Anker Soundcore R50i Earbuds" class="h-11 px-md rounded bg-card-bg border border-default-border font-body text-body-md text-primary-text focus:border-brand-blue focus:ring-2 focus:ring-light-blue-surface focus:outline-none">
+                </label>
+                <label class="flex flex-col gap-xs">
+                  <span class="font-label text-label-md text-primary-text" data-design-text-token="label-md">Fixed Cost (৳)</span>
+                  <input id="calc-fixed" type="number" min="0" value="45000" class="calc-input h-11 px-md rounded bg-card-bg border border-default-border font-body text-body-md text-primary-text tabular-nums focus:border-brand-blue focus:ring-2 focus:ring-light-blue-surface focus:outline-none">
+                </label>
+                <label class="flex flex-col gap-xs">
+                  <span class="font-label text-label-md text-primary-text" data-design-text-token="label-md">Variable Cost / Unit (৳)</span>
+                  <input id="calc-variable" type="number" min="0" value="1450" class="calc-input h-11 px-md rounded bg-card-bg border border-default-border font-body text-body-md text-primary-text tabular-nums focus:border-brand-blue focus:ring-2 focus:ring-light-blue-surface focus:outline-none">
+                </label>
+                <label class="flex flex-col gap-xs">
+                  <span class="font-label text-label-md text-primary-text" data-design-text-token="label-md">Desired Profit Margin (%)</span>
+                  <input id="calc-margin" type="number" min="1" max="95" value="30" class="calc-input h-11 px-md rounded bg-card-bg border border-default-border font-body text-body-md text-primary-text tabular-nums focus:border-brand-blue focus:ring-2 focus:ring-light-blue-surface focus:outline-none">
+                </label>
+                <label class="flex flex-col gap-xs">
+                  <span class="font-label text-label-md text-primary-text" data-design-text-token="label-md">Expected Sales Qty</span>
+                  <input id="calc-qty" type="number" min="1" value="200" class="calc-input h-11 px-md rounded bg-card-bg border border-default-border font-body text-body-md text-primary-text tabular-nums focus:border-brand-blue focus:ring-2 focus:ring-light-blue-surface focus:outline-none">
+                </label>
+              </div>
+              <p id="calc-error" hidden class="font-body text-body-sm text-danger" data-design-text-token="body-sm">Margin must be between 1% and 95% and costs must be non-negative.</p>
+            </article>
+
+            <!-- Result Panel -->
+            <article class="lg:col-span-6 bg-card-bg border border-light-blue-border rounded-lg p-2xl shadow-sm flex flex-col gap-lg">
+              <div class="flex items-center justify-between">
+                <h2 class="font-headline text-headline-md text-primary-text" data-design-text-token="headline-md">Profitability &amp; Break-even</h2>
+                <span class="inline-flex items-center px-sm py-xs rounded-full bg-light-blue-surface text-light-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">Live Calculation</span>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-lg">
+                <div class="p-lg rounded-lg bg-secondary-bg border border-light-blue-border flex flex-col gap-xs">
+                  <span class="font-label text-label-md text-secondary-text" data-design-text-token="label-md">Recommended Selling Price</span>
+                  <span id="res-selling-price" class="font-kpi text-kpi-lg text-light-primary tabular-nums" data-design-text-token="kpi-lg">৳2,071</span>
+                </div>
+                <div class="p-lg rounded-lg bg-secondary-bg border border-default-border flex flex-col gap-xs">
+                  <span class="font-label text-label-md text-secondary-text" data-design-text-token="label-md">Break-even Quantity</span>
+                  <span id="res-breakeven-qty" class="font-kpi text-kpi-lg text-primary-text tabular-nums" data-design-text-token="kpi-lg">73 units</span>
+                </div>
+                <div class="p-lg rounded-lg bg-card-bg border border-default-border flex flex-col gap-xs">
+                  <span class="font-label text-label-md text-secondary-text" data-design-text-token="label-md">Profit Per Unit</span>
+                  <span id="res-unit-profit" class="font-headline text-headline-md text-success tabular-nums" data-design-text-token="headline-md">৳621</span>
+                </div>
+                <div class="p-lg rounded-lg bg-card-bg border border-default-border flex flex-col gap-xs">
+                  <span class="font-label text-label-md text-secondary-text" data-design-text-token="label-md">Expected Total Profit</span>
+                  <span id="res-total-profit" class="font-headline text-headline-md text-success tabular-nums" data-design-text-token="headline-md">৳79,286</span>
+                </div>
+                <div class="p-lg rounded-lg bg-card-bg border border-default-border flex flex-col gap-xs">
+                  <span class="font-label text-label-md text-secondary-text" data-design-text-token="label-md">Total Production Cost</span>
+                  <span id="res-total-cost" class="font-headline text-headline-md text-primary-text tabular-nums" data-design-text-token="headline-md">৳3,35,000</span>
+                </div>
+                <div class="p-lg rounded-lg bg-card-bg border border-default-border flex flex-col gap-xs">
+                  <span class="font-label text-label-md text-secondary-text" data-design-text-token="label-md">Break-even Revenue</span>
+                  <span id="res-breakeven-rev" class="font-headline text-headline-md text-primary-text tabular-nums" data-design-text-token="headline-md">৳1,51,214</span>
+                </div>
+              </div>
+
+              <details class="pt-md border-t border-default-border">
+                <summary class="font-label text-label-md text-light-on-primary-container cursor-pointer" data-design-text-token="label-md">View Pricing &amp; Break-even Formulas</summary>
+                <div class="mt-sm flex flex-col gap-xs font-body text-body-sm text-secondary-text" data-design-text-token="body-sm">
+                  <p>Total Cost = Fixed Cost + (Variable Cost × Quantity)</p>
+                  <p>Selling Price = Variable Cost / (1 − Desired Profit Margin)</p>
+                  <p>Break-even Quantity = ⌈ Fixed Cost / (Selling Price − Variable Cost) ⌉</p>
+                </div>
+              </details>
+            </article>
+          </section>
+        </div>
+
+        <!-- MODULE 4: SALES & LEAD MANAGEMENT -->
+        <div id="view-sales" data-module-view="sales" hidden class="flex flex-col gap-2xl">
+          <section class="flex flex-col md:flex-row md:items-center md:justify-between gap-lg">
+            <div class="flex flex-col gap-xs">
+              <h1 class="font-display text-display-sm text-primary-text" data-design-text-token="display-sm">Sales &amp; Leads</h1>
+              <p class="font-body text-body-md text-secondary-text" data-design-text-token="body-md">Record potential customers and stay on top of every scheduled follow-up.</p>
+            </div>
+            <button id="toggle-lead-form-btn" type="button" class="inline-flex items-center justify-center gap-sm h-11 px-xl rounded bg-light-primary text-light-on-primary hover:bg-secondary-blue transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">person_add</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Add Lead</span>
+            </button>
+          </section>
+
+          <!-- Follow-up Reminder Panel -->
+          <section class="bg-info-surface/50 border border-light-blue-border rounded-lg p-xl flex flex-col gap-md">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-sm">
+                <span class="material-symbols-outlined text-[20px] text-light-on-primary-container" aria-hidden="true">notifications_active</span>
+                <h2 class="font-headline text-headline-md text-primary-text" data-design-text-token="headline-md">Follow-up Reminders</h2>
+              </div>
+              <span id="followup-count-badge" class="inline-flex items-center px-sm py-xs rounded-full bg-light-blue-surface text-light-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">0 Due</span>
+            </div>
+            <div id="followup-list" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-md"></div>
+          </section>
+
+          <!-- Add Lead Form (Collapsible) -->
+          <section id="add-lead-panel" hidden class="bg-card-bg border border-light-blue-border rounded-lg p-2xl shadow-sm flex flex-col gap-lg">
+            <div class="flex items-center justify-between">
+              <h2 class="font-headline text-headline-md text-primary-text" data-design-text-token="headline-md">Record New Lead</h2>
+              <button id="close-lead-form-btn" type="button" class="font-label text-label-md text-secondary-text hover:text-primary-text" data-design-text-token="label-md">Cancel</button>
+            </div>
+            <form id="new-lead-form" class="grid grid-cols-1 md:grid-cols-4 gap-lg">
+              <label class="flex flex-col gap-xs">
+                <span class="font-label text-label-md text-primary-text" data-design-text-token="label-md">Lead / Business Name</span>
+                <input id="lead-name" type="text" required placeholder="e.g., Uttara Mobile Zone" class="h-11 px-md rounded bg-card-bg border border-default-border font-body text-body-md text-primary-text focus:border-brand-blue focus:ring-2 focus:ring-light-blue-surface focus:outline-none">
+              </label>
+              <label class="flex flex-col gap-xs">
+                <span class="font-label text-label-md text-primary-text" data-design-text-token="label-md">Potential Value (৳)</span>
+                <input id="lead-value" type="number" min="1" required placeholder="65000" class="h-11 px-md rounded bg-card-bg border border-default-border font-body text-body-md text-primary-text focus:border-brand-blue focus:ring-2 focus:ring-light-blue-surface focus:outline-none">
+              </label>
+              <label class="flex flex-col gap-xs">
+                <span class="font-label text-label-md text-primary-text" data-design-text-token="label-md">Next Follow-up</span>
+                <input id="lead-followup" type="date" required value="2026-12-23" class="h-11 px-md rounded bg-card-bg border border-default-border font-body text-body-md text-primary-text focus:border-brand-blue focus:ring-2 focus:ring-light-blue-surface focus:outline-none">
+              </label>
+              <div class="flex items-end">
+                <button type="submit" class="w-full h-11 px-xl rounded bg-light-primary text-light-on-primary hover:bg-secondary-blue font-label text-label-lg">
+                  <span data-design-text-token="label-lg">Save Lead</span>
+                </button>
+              </div>
+            </form>
+          </section>
+
+          <!-- Leads Table -->
+          <section class="bg-card-bg border border-default-border rounded-lg overflow-hidden shadow-sm">
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead class="bg-secondary-bg border-b border-default-border">
+                  <tr>
+                    <th class="py-md px-lg font-label text-label-md text-secondary-text" data-design-text-token="label-md">Customer</th>
+                    <th class="py-md px-lg font-label text-label-md text-secondary-text" data-design-text-token="label-md">Source</th>
+                    <th class="py-md px-lg font-label text-label-md text-secondary-text text-right" data-design-text-token="label-md">Deal Value</th>
+                    <th class="py-md px-lg font-label text-label-md text-secondary-text" data-design-text-token="label-md">Stage</th>
+                    <th class="py-md px-lg font-label text-label-md text-secondary-text" data-design-text-token="label-md">Next Follow-up</th>
+                    <th class="py-md px-lg font-label text-label-md text-secondary-text text-right" data-design-text-token="label-md">Action</th>
+                  </tr>
+                </thead>
+                <tbody id="leads-table-body" class="divide-y divide-default-border"></tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+
+        <!-- MODULE 5: CUSTOMER SUPPORT & AI REPLY ASSISTANT -->
+        <div id="view-support" data-module-view="support" hidden class="flex flex-col gap-2xl">
+          <section class="flex flex-col gap-xs">
+            <h1 class="font-display text-display-sm text-primary-text" data-design-text-token="display-sm">Customer Support</h1>
+            <p class="font-body text-body-md text-secondary-text" data-design-text-token="body-md">Track customer complaints by priority and draft empathetic, accurate replies with the AI Reply Assistant.</p>
+          </section>
+
+          <section class="grid grid-cols-1 xl:grid-cols-12 gap-xl items-start">
+            <!-- Complaint List -->
+            <article class="xl:col-span-7 bg-card-bg border border-default-border rounded-lg overflow-hidden shadow-sm">
+              <div class="p-lg border-b border-default-border flex flex-col sm:flex-row sm:items-center justify-between gap-md">
+                <input id="complaint-search" type="search" placeholder="Search ticket ID or customer..." class="h-10 px-md rounded bg-secondary-bg border border-default-border font-body text-body-sm text-primary-text placeholder:text-muted-text w-full sm:w-[260px] focus:bg-card-bg focus:border-brand-blue focus:ring-2 focus:ring-light-blue-surface focus:outline-none">
+                <span class="font-body text-body-sm text-secondary-text" data-design-text-token="body-sm">Select a ticket to draft reply</span>
+              </div>
+              <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                  <thead class="bg-secondary-bg border-b border-default-border">
+                    <tr>
+                      <th class="py-md px-lg font-label text-label-md text-secondary-text" data-design-text-token="label-md">Ticket</th>
+                      <th class="py-md px-lg font-label text-label-md text-secondary-text" data-design-text-token="label-md">Customer &amp; Subject</th>
+                      <th class="py-md px-lg font-label text-label-md text-secondary-text" data-design-text-token="label-md">Priority</th>
+                      <th class="py-md px-lg font-label text-label-md text-secondary-text" data-design-text-token="label-md">Status</th>
+                    </tr>
+                  </thead>
+                  <tbody id="complaints-table-body" class="divide-y divide-default-border"></tbody>
+                </table>
+              </div>
+            </article>
+
+            <!-- AI Reply Assistant Panel -->
+            <article class="xl:col-span-5 bg-card-bg border border-light-blue-border rounded-lg p-2xl shadow-sm flex flex-col gap-lg">
+              <header class="flex items-center justify-between gap-md">
+                <div class="flex items-center gap-sm">
+                  <div class="w-9 h-9 rounded bg-light-blue-surface text-light-on-primary-container flex items-center justify-center">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">auto_awesome</span>
+                  </div>
+                  <div>
+                    <h2 class="font-headline text-headline-md text-primary-text" data-design-text-token="headline-md">AI Reply Assistant</h2>
+                    <p id="ai-ticket-meta" class="font-caption text-caption text-secondary-text" data-design-text-token="caption">TKT-1042 · Delivery Issues · Urgent</p>
+                  </div>
+                </div>
+              </header>
+
+              <div class="p-md rounded bg-secondary-bg border border-default-border flex flex-col gap-xs">
+                <span class="font-label text-label-sm text-secondary-text" data-design-text-token="label-sm">Customer Message</span>
+                <p id="ai-complaint-text" class="font-body text-body-sm text-primary-text" data-design-text-token="body-sm">Ordered 10 units for our Sylhet branch 5 days ago, still haven&#39;t received the courier tracking update.</p>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-sm">
+                <button id="ai-generate-btn" type="button" class="inline-flex items-center gap-xs h-10 px-lg rounded bg-light-primary text-light-on-primary hover:bg-secondary-blue font-label text-label-md transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">auto_awesome</span>
+                  <span data-design-text-token="label-md">Generate Reply</span>
+                </button>
+                <button id="ai-copy-btn" type="button" class="inline-flex items-center gap-xs h-10 px-lg rounded bg-card-bg border border-default-border text-primary-text hover:bg-secondary-bg font-label text-label-md transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">content_copy</span>
+                  <span id="ai-copy-label" data-design-text-token="label-md">Copy Reply</span>
+                </button>
+                <button id="ai-resolve-btn" type="button" class="inline-flex items-center gap-xs h-10 px-lg rounded bg-success-surface text-on-success-surface hover:opacity-90 font-label text-label-md transition-opacity duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="label-md">Mark Resolved</span>
+                </button>
+              </div>
+
+              <label class="flex flex-col gap-xs">
+                <span class="font-label text-label-md text-primary-text" data-design-text-token="label-md">Editable Draft Reply (review before sending)</span>
+                <textarea id="ai-reply-textarea" rows="6" class="p-md rounded bg-card-bg border border-default-border font-body text-body-sm text-primary-text focus:border-brand-blue focus:ring-2 focus:ring-light-blue-surface focus:outline-none"></textarea>
+              </label>
+            </article>
+          </section>
+        </div>
+
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var sidebar = document.getElementById('app-sidebar');
+      var backdrop = document.getElementById('sidebar-backdrop');
+      var openBtn = document.getElementById('sidebar-open-btn');
+      var closeBtn = document.getElementById('sidebar-close-btn');
+
+      function openSidebar() {
+        sidebar.classList.remove('-translate-x-full');
+        backdrop.classList.remove('hidden');
+      }
+      function closeSidebar() {
+        sidebar.classList.add('-translate-x-full');
+        backdrop.classList.add('hidden');
+      }
+      if (openBtn) openBtn.addEventListener('click', openSidebar);
+      if (closeBtn) closeBtn.addEventListener('click', closeSidebar);
+      if (backdrop) backdrop.addEventListener('click', closeSidebar);
+
+      var bizBtn = document.getElementById('business-selector-btn');
+      var bizMenu = document.getElementById('business-selector-menu');
+      var bizName = document.getElementById('active-business-name');
+      if (bizBtn && bizMenu) {
+        bizBtn.addEventListener('click', function () {
+          var isHidden = bizMenu.hasAttribute('hidden');
+          if (isHidden) { bizMenu.removeAttribute('hidden'); bizBtn.setAttribute('aria-expanded', 'true'); }
+          else { bizMenu.setAttribute('hidden', ''); bizBtn.setAttribute('aria-expanded', 'false'); }
+        });
+        document.querySelectorAll('.biz-option').forEach(function (opt) {
+          opt.addEventListener('click', function () {
+            if (bizName) bizName.textContent = opt.getAttribute('data-biz');
+            bizMenu.setAttribute('hidden', '');
+            bizBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      var quickBtn = document.getElementById('quick-add-btn');
+      var quickMenu = document.getElementById('quick-add-menu');
+      if (quickBtn && quickMenu) {
+        quickBtn.addEventListener('click', function () {
+          var isHidden = quickMenu.hasAttribute('hidden');
+          if (isHidden) { quickMenu.removeAttribute('hidden'); quickBtn.setAttribute('aria-expanded', 'true'); }
+          else { quickMenu.setAttribute('hidden', ''); quickBtn.setAttribute('aria-expanded', 'false'); }
+        });
+      }
+
+      document.addEventListener('click', function (e) {
+        if (bizBtn && bizMenu && !bizBtn.contains(e.target) && !bizMenu.contains(e.target)) {
+          bizMenu.setAttribute('hidden', ''); bizBtn.setAttribute('aria-expanded', 'false');
+        }
+        if (quickBtn && quickMenu && !quickBtn.contains(e.target) && !quickMenu.contains(e.target)) {
+          quickMenu.setAttribute('hidden', ''); quickBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      // Module Tab Switching
+      var tabTitles = {
+        dashboard: ['Dashboard', 'Business Overview'],
+        finance: ['Finance', 'Finance & Invoices'],
+        inventory: ['Inventory', 'Inventory Management'],
+        pricing: ['Pricing', 'Pricing & Profitability'],
+        sales: ['Sales', 'Sales & Leads'],
+        support: ['Support', 'Customer Support']
+      };
+
+      function switchModule(tab) {
+        if (!tabTitles[tab]) return;
+        document.querySelectorAll('[data-module-view]').forEach(function (el) {
+          if (el.getAttribute('data-module-view') === tab) el.removeAttribute('hidden');
+          else el.setAttribute('hidden', '');
+        });
+        document.querySelectorAll('.nav-tab-link').forEach(function (link) {
+          var isTarget = link.getAttribute('data-nav-tab') === tab;
+          if (isTarget) {
+            link.setAttribute('aria-current', 'page');
+            link.classList.add('bg-light-primary-container', 'text-light-on-primary-container');
+            link.classList.remove('text-secondary-text', 'hover:bg-secondary-bg', 'hover:text-primary-text');
+          } else {
+            link.removeAttribute('aria-current');
+            link.classList.remove('bg-light-primary-container', 'text-light-on-primary-container');
+            link.classList.add('text-secondary-text', 'hover:bg-secondary-bg', 'hover:text-primary-text');
+          }
+        });
+        var bcMod = document.getElementById('breadcrumb-module');
+        var bcPage = document.getElementById('breadcrumb-page');
+        if (bcMod) bcMod.textContent = tabTitles[tab][0];
+        if (bcPage) bcPage.textContent = tabTitles[tab][1];
+        closeSidebar();
+      }
+
+      document.querySelectorAll('.nav-tab-link').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+          e.preventDefault();
+          switchModule(link.getAttribute('data-nav-tab'));
+        });
+      });
+
+      document.querySelectorAll('a[href="#finance"], a[href="#inventory"], a[href="#pricing"], a[href="#sales"], a[href="#support"]').forEach(function (link) {
+        if (!link.classList.contains('nav-tab-link')) {
+          link.addEventListener('click', function (e) {
+            e.preventDefault();
+            switchModule(link.getAttribute('href').slice(1));
+          });
+        }
+      });
+
+      // Quick Add shortcuts
+      document.querySelectorAll('#quick-add-menu a').forEach(function (item) {
+        item.addEventListener('click', function (e) {
+          e.preventDefault();
+          var href = item.getAttribute('href');
+          if (quickMenu) quickMenu.setAttribute('hidden', '');
+          if (href === '#create-invoice') { switchModule('finance'); document.getElementById('create-invoice-panel').removeAttribute('hidden'); }
+          else if (href === '#add-product') { switchModule('inventory'); document.getElementById('add-product-panel').removeAttribute('hidden'); }
+          else if (href === '#add-lead') { switchModule('sales'); document.getElementById('add-lead-panel').removeAttribute('hidden'); }
+          else if (href === '#log-complaint') { switchModule('support'); }
+        });
+      });
+
+      var dashCreateInvBtn = document.getElementById('dashboard-create-invoice-btn');
+      if (dashCreateInvBtn) {
+        dashCreateInvBtn.addEventListener('click', function () {
+          switchModule('finance');
+          var panel = document.getElementById('create-invoice-panel');
+          if (panel) panel.removeAttribute('hidden');
+        });
+      }
+
+      function fmtBDT(n) { return '৳' + Math.round(n).toLocaleString('en-IN'); }
+
+      // 1. FINANCE & INVOICES
+      var invoices = [
+        { id: 'INV-2026-089', customer: 'Bengal Gadget House', due: '2026-12-28', total: 32500, paid: 0, status: 'Pending' },
+        { id: 'INV-2026-084', customer: 'Rahman Electronics', due: '2026-12-10', total: 34200, paid: 0, status: 'Overdue' },
+        { id: 'INV-2026-081', customer: 'Mirpur Tech Bazar', due: '2026-12-14', total: 21200, paid: 5000, status: 'Overdue' },
+        { id: 'INV-2026-079', customer: 'Khulna Retail Hub', due: '2026-12-18', total: 18000, paid: 0, status: 'Overdue' },
+        { id: 'INV-2026-075', customer: 'Chattogram Traders', due: '2026-12-22', total: 45000, paid: 45000, status: 'Paid' }
+      ];
+      var invFilter = 'All';
+
+      function renderInvoices() {
+        var q = (document.getElementById('invoice-search').value || '').toLowerCase();
+        var tbody = document.getElementById('invoice-table-body');
+        var totalInv = 0, totalPaid = 0, totalOut = 0, totalOver = 0;
+        invoices.forEach(function (inv) {
+          var owed = Math.max(0, inv.total - inv.paid);
+          totalInv += inv.total; totalPaid += inv.paid; totalOut += owed;
+          if (inv.status === 'Overdue') totalOver += owed;
+        });
+        document.getElementById('fin-total-invoiced').textContent = fmtBDT(totalInv);
+        document.getElementById('fin-total-collected').textContent = fmtBDT(totalPaid);
+        document.getElementById('fin-total-outstanding').textContent = fmtBDT(totalOut);
+        document.getElementById('fin-total-overdue').textContent = fmtBDT(totalOver);
+
+        tbody.innerHTML = invoices.filter(function (inv) {
+          var matchFilter = invFilter === 'All' || inv.status === invFilter;
+          var matchQ = inv.id.toLowerCase().includes(q) || inv.customer.toLowerCase().includes(q);
+          return matchFilter && matchQ;
+        }).map(function (inv) {
+          var owed = Math.max(0, inv.total - inv.paid);
+          var badgeCls = inv.status === 'Paid' ? 'bg-success-surface text-on-success-surface'
+            : inv.status === 'Overdue' ? 'bg-danger-surface text-on-danger-surface'
+            : 'bg-info-surface text-on-info-surface';
+          return '<tr class="hover:bg-secondary-bg">'
+            + '<td class="py-md px-lg font-body text-body-sm text-primary-text tabular-nums">' + inv.id + '</td>'
+            + '<td class="py-md px-lg font-body text-body-sm text-primary-text">' + inv.customer + '</td>'
+            + '<td class="py-md px-lg font-body text-body-sm text-secondary-text tabular-nums">' + inv.due + '</td>'
+            + '<td class="py-md px-lg font-body text-body-sm text-primary-text tabular-nums text-right">' + fmtBDT(inv.total) + '</td>'
+            + '<td class="py-md px-lg font-body text-body-sm text-primary-text tabular-nums text-right">' + fmtBDT(owed) + '</td>'
+            + '<td class="py-md px-lg"><span class="inline-flex px-sm py-xs rounded-full font-label text-label-sm ' + badgeCls + '">' + inv.status + '</span></td>'
+            + '<td class="py-md px-lg text-right">' + (owed > 0 ? '<button type="button" data-pay-id="' + inv.id + '" class="pay-inv-btn px-md py-xs rounded bg-light-primary-container text-light-on-primary-container font-label text-label-sm hover:bg-light-blue-border">Mark Paid</button>' : '<span class="font-caption text-caption text-secondary-text">Settled</span>') + '</td>'
+            + '</tr>';
+        }).join('');
+
+        document.querySelectorAll('.pay-inv-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var id = btn.getAttribute('data-pay-id');
+            invoices = invoices.map(function (inv) {
+              if (inv.id === id) { inv.paid = inv.total; inv.status = 'Paid'; }
+              return inv;
+            });
+            renderInvoices();
+          });
+        });
+      }
+
+      document.getElementById('toggle-invoice-form-btn').addEventListener('click', function () {
+        document.getElementById('create-invoice-panel').removeAttribute('hidden');
+      });
+      document.getElementById('close-invoice-form-btn').addEventListener('click', function () {
+        document.getElementById('create-invoice-panel').setAttribute('hidden', '');
+      });
+      document.getElementById('new-invoice-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var cust = document.getElementById('inv-customer').value.trim();
+        var due = document.getElementById('inv-due').value;
+        var amt = Number(document.getElementById('inv-amount').value);
+        if (!cust || !amt) return;
+        var isOverdue = due < '2026-12-23';
+        invoices.unshift({ id: 'INV-2026-0' + (90 + invoices.length), customer: cust, due: due, total: amt, paid: 0, status: isOverdue ? 'Overdue' : 'Pending' });
+        e.target.reset();
+        document.getElementById('create-invoice-panel').setAttribute('hidden', '');
+        renderInvoices();
+      });
+      document.getElementById('invoice-search').addEventListener('input', renderInvoices);
+      document.querySelectorAll('.inv-filter-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          invFilter = btn.getAttribute('data-inv-filter');
+          document.querySelectorAll('.inv-filter-btn').forEach(function (b) {
+            b.className = b === btn
+              ? 'inv-filter-btn h-9 px-md rounded bg-light-primary-container text-light-on-primary-container font-label text-label-sm'
+              : 'inv-filter-btn h-9 px-md rounded bg-secondary-bg text-secondary-text hover:text-primary-text font-label text-label-sm';
+          });
+          renderInvoices();
+        });
+      });
+      renderInvoices();
+
+      // 2. INVENTORY MANAGEMENT
+      var products = [
+        { sku: 'SKU-ANK-50', name: 'Anker Soundcore R50i', qty: 68, min: 20, cost: 1450 },
+        { sku: 'SKU-BAS-20', name: 'Baseus 20W USB-C Adapter', qty: 6, min: 15, cost: 720 },
+        { sku: 'SKU-LOG-M3', name: 'Logitech M331 Silent Mouse', qty: 0, min: 10, cost: 1180 },
+        { sku: 'SKU-UGR-HUB', name: 'Ugreen 5-in-1 Type-C Hub', qty: 9, min: 12, cost: 1650 }
+      ];
+
+      function renderInventory() {
+        var q = (document.getElementById('inventory-search').value || '').toLowerCase();
+        var lowItems = products.filter(function (p) { return p.qty <= p.min; });
+        document.getElementById('reorder-count-badge').textContent = lowItems.length + ' Items Need Restock';
+        document.getElementById('reorder-list').innerHTML = lowItems.map(function (p) {
+          var suggest = Math.max(10, p.min * 2 - p.qty);
+          return '<div class="bg-card-bg border border-default-border rounded p-md flex items-center justify-between gap-md">'
+            + '<div><p class="font-title text-title-md text-primary-text">' + p.name + '</p>'
+            + '<p class="font-body text-body-sm text-secondary-text tabular-nums">Stock: ' + p.qty + ' / Min: ' + p.min + ' · Reorder +' + suggest + '</p></div>'
+            + '<button type="button" data-restock-sku="' + p.sku + '" class="restock-btn h-9 px-md rounded bg-light-primary text-light-on-primary font-label text-label-sm shrink-0">+10 Restock</button>'
+            + '</div>';
+        }).join('');
+
+        document.getElementById('inventory-table-body').innerHTML = products.filter(function (p) {
+          return p.name.toLowerCase().includes(q) || p.sku.toLowerCase().includes(q);
+        }).map(function (p) {
+          var status = p.qty === 0 ? 'Out of Stock' : p.qty <= p.min ? 'Low Stock' : 'In Stock';
+          var badgeCls = p.qty === 0 ? 'bg-danger-surface text-on-danger-surface'
+            : p.qty <= p.min ? 'bg-warning-surface text-on-warning-surface'
+            : 'bg-success-surface text-on-success-surface';
+          return '<tr class="hover:bg-secondary-bg">'
+            + '<td class="py-md px-lg font-body text-body-sm text-primary-text">' + p.name + '</td>'
+            + '<td class="py-md px-lg font-body text-body-sm text-secondary-text tabular-nums">' + p.sku + '</td>'
+            + '<td class="py-md px-lg font-body text-body-sm text-primary-text tabular-nums text-right">' + p.qty + '</td>'
+            + '<td class="py-md px-lg font-body text-body-sm text-secondary-text tabular-nums text-right">' + p.min + '</td>'
+            + '<td class="py-md px-lg font-body text-body-sm text-primary-text tabular-nums text-right">' + fmtBDT(p.cost) + '</td>'
+            + '<td class="py-md px-lg"><span class="inline-flex px-sm py-xs rounded-full font-label text-label-sm ' + badgeCls + '">' + status + '</span></td>'
+            + '<td class="py-md px-lg text-right"><button type="button" data-restock-sku="' + p.sku + '" class="restock-btn px-md py-xs rounded bg-light-primary-container text-light-on-primary-container font-label text-label-sm hover:bg-light-blue-border">+10 Restock</button></td>'
+            + '</tr>';
+        }).join('');
+
+        document.querySelectorAll('.restock-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var sku = btn.getAttribute('data-restock-sku');
+            products = products.map(function (p) { if (p.sku === sku) p.qty += 10; return p; });
+            renderInventory();
+          });
+        });
+      }
+
+      document.getElementById('toggle-product-form-btn').addEventListener('click', function () {
+        document.getElementById('add-product-panel').removeAttribute('hidden');
+      });
+      document.getElementById('close-product-form-btn').addEventListener('click', function () {
+        document.getElementById('add-product-panel').setAttribute('hidden', '');
+      });
+      document.getElementById('new-product-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = document.getElementById('prod-name').value.trim();
+        var qty = Number(document.getElementById('prod-qty').value);
+        var min = Number(document.getElementById('prod-min').value);
+        if (!name) return;
+        products.unshift({ sku: 'SKU-NEW-' + (products.length + 10), name: name, qty: qty, min: min, cost: 950 });
+        e.target.reset();
+        document.getElementById('add-product-panel').setAttribute('hidden', '');
+        renderInventory();
+      });
+      document.getElementById('inventory-search').addEventListener('input', renderInventory);
+      renderInventory();
+
+      // 3. PRICING & PROFITABILITY CALCULATOR
+      function recalcPricing() {
+        var fixed = Number(document.getElementById('calc-fixed').value);
+        var variable = Number(document.getElementById('calc-variable').value);
+        var marginPct = Number(document.getElementById('calc-margin').value);
+        var qty = Number(document.getElementById('calc-qty').value);
+        var err = document.getElementById('calc-error');
+
+        if (fixed < 0 || variable < 0 || marginPct <= 0 || marginPct >= 95 || qty <= 0) {
+          err.removeAttribute('hidden');
+          return;
+        }
+        err.setAttribute('hidden', '');
+        var margin = marginPct / 100;
+        var sellingPrice = variable / (1 - margin);
+        var unitProfit = sellingPrice - variable;
+        var totalCost = fixed + (variable * qty);
+        var totalProfit = (sellingPrice * qty) - totalCost;
+        var breakevenQty = unitProfit > 0 ? Math.ceil(fixed / unitProfit) : 0;
+        var breakevenRev = breakevenQty * sellingPrice;
+
+        document.getElementById('res-selling-price').textContent = fmtBDT(sellingPrice);
+        document.getElementById('res-breakeven-qty').textContent = breakevenQty + ' units';
+        document.getElementById('res-unit-profit').textContent = fmtBDT(unitProfit);
+        document.getElementById('res-total-profit').textContent = fmtBDT(totalProfit);
+        document.getElementById('res-total-cost').textContent = fmtBDT(totalCost);
+        document.getElementById('res-breakeven-rev').textContent = fmtBDT(breakevenRev);
+      }
+      document.querySelectorAll('.calc-input').forEach(function (inp) {
+        inp.addEventListener('input', recalcPricing);
+      });
+      recalcPricing();
+
+      // 4. SALES & LEADS
+      var leads = [
+        { id: 1, name: 'Mirpur Gadget Point', source: 'Facebook Ads', value: 85000, stage: 'Negotiation', followup: '2026-12-23' },
+        { id: 2, name: "Sadia's Lifestyle Studio", source: 'WhatsApp', value: 55000, stage: 'Interested', followup: '2026-12-23' },
+        { id: 3, name: 'Narayanganj Mart', source: 'Referral', value: 120000, stage: 'New', followup: '2026-12-22' },
+        { id: 4, name: 'Rajshahi Electronics', source: 'Website', value: 42000, stage: 'Converted', followup: '2026-12-28' }
+      ];
+
+      function renderLeads() {
+        var due = leads.filter(function (l) { return l.stage !== 'Converted' && l.followup <= '2026-12-23'; });
+        document.getElementById('followup-count-badge').textContent = due.length + ' Due Today / Overdue';
+        document.getElementById('followup-list').innerHTML = due.map(function (l) {
+          return '<div class="bg-card-bg border border-default-border rounded p-md flex items-center justify-between gap-md">'
+            + '<div><p class="font-title text-title-md text-primary-text">' + l.name + '</p>'
+            + '<p class="font-body text-body-sm text-secondary-text tabular-nums">Due: ' + l.followup + ' · ' + fmtBDT(l.value) + '</p></div>'
+            + '<button type="button" data-lead-id="' + l.id + '" class="convert-lead-btn h-9 px-md rounded bg-light-primary text-light-on-primary font-label text-label-sm shrink-0">Convert</button>'
+            + '</div>';
+        }).join('');
+
+        document.getElementById('leads-table-body').innerHTML = leads.map(function (l) {
+          var badgeCls = l.stage === 'Converted' ? 'bg-success-surface text-on-success-surface'
+            : l.stage === 'Negotiation' ? 'bg-warning-surface text-on-warning-surface'
+            : 'bg-info-surface text-on-info-surface';
+          return '<tr class="hover:bg-secondary-bg">'
+            + '<td class="py-md px-lg font-body text-body-sm text-primary-text">' + l.name + '</td>'
+            + '<td class="py-md px-lg font-body text-body-sm text-secondary-text">' + l.source + '</td>'
+            + '<td class="py-md px-lg font-body text-body-sm text-primary-text tabular-nums text-right">' + fmtBDT(l.value) + '</td>'
+            + '<td class="py-md px-lg"><span class="inline-flex px-sm py-xs rounded-full font-label text-label-sm ' + badgeCls + '">' + l.stage + '</span></td>'
+            + '<td class="py-md px-lg font-body text-body-sm text-secondary-text tabular-nums">' + l.followup + '</td>'
+            + '<td class="py-md px-lg text-right">' + (l.stage !== 'Converted' ? '<button type="button" data-lead-id="' + l.id + '" class="convert-lead-btn px-md py-xs rounded bg-light-primary-container text-light-on-primary-container font-label text-label-sm hover:bg-light-blue-border">Mark Converted</button>' : '<span class="font-caption text-caption text-secondary-text">Won</span>') + '</td>'
+            + '</tr>';
+        }).join('');
+
+        document.querySelectorAll('.convert-lead-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var id = Number(btn.getAttribute('data-lead-id'));
+            leads = leads.map(function (l) { if (l.id === id) l.stage = 'Converted'; return l; });
+            renderLeads();
+          });
+        });
+      }
+
+      document.getElementById('toggle-lead-form-btn').addEventListener('click', function () {
+        document.getElementById('add-lead-panel').removeAttribute('hidden');
+      });
+      document.getElementById('close-lead-form-btn').addEventListener('click', function () {
+        document.getElementById('add-lead-panel').setAttribute('hidden', '');
+      });
+      document.getElementById('new-lead-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = document.getElementById('lead-name').value.trim();
+        var val = Number(document.getElementById('lead-value').value);
+        var fup = document.getElementById('lead-followup').value;
+        if (!name || !val) return;
+        leads.unshift({ id: Date.now(), name: name, source: 'Direct', value: val, stage: 'New', followup: fup });
+        e.target.reset();
+        document.getElementById('add-lead-panel').setAttribute('hidden', '');
+        renderLeads();
+      });
+      renderLeads();
+
+      // 5. CUSTOMER SUPPORT & AI REPLY ASSISTANT
+      var complaints = [
+        { id: 'TKT-1042', customer: 'Alif Traders (Sylhet)', subject: 'Courier delay on 10-unit order', category: 'Delivery Issues', priority: 'Urgent', status: 'Open', message: 'Ordered 10 units for our Sylhet branch 5 days ago, still haven\'t received the courier tracking update.' },
+        { id: 'TKT-1041', customer: 'Nadia Rahman', subject: 'Damaged adapter packaging', category: 'Product Problems', priority: 'Urgent', status: 'In Progress', message: 'One Baseus 20W adapter box arrived crushed. Please let us know the next step for inspection.' },
+        { id: 'TKT-1039', customer: 'Dhanmondi Mart', subject: 'bKash payment receipt mismatch', category: 'Payment Issues', priority: 'Medium', status: 'Open', message: 'Paid ৳18,500 via bKash Merchant yesterday, waiting for updated invoice receipt.' }
+      ];
+      var activeTicketId = 'TKT-1042';
+
+      function buildDraft(t) {
+        return 'Dear ' + t.customer + ',\n\nThank you for reaching out regarding ' + t.id + ' (' + t.subject + '). We have logged this under ' + t.category + ' with ' + t.priority + ' priority and our operations team is reviewing the details right now.\n\nWe will follow up with a verified update as soon as our team completes the check.\n\nBest regards,\nBizMate Support Team';
+      }
+
+      function selectTicket(id) {
+        activeTicketId = id;
+        var t = complaints.find(function (c) { return c.id === id; }) || complaints[0];
+        document.getElementById('ai-ticket-meta').textContent = t.id + ' · ' + t.category + ' · ' + t.priority;
+        document.getElementById('ai-complaint-text').textContent = t.message;
+        document.getElementById('ai-reply-textarea').value = buildDraft(t);
+        renderComplaints();
+      }
+
+      function renderComplaints() {
+        var q = (document.getElementById('complaint-search').value || '').toLowerCase();
+        document.getElementById('complaints-table-body').innerHTML = complaints.filter(function (c) {
+          return c.id.toLowerCase().includes(q) || c.customer.toLowerCase().includes(q) || c.subject.toLowerCase().includes(q);
+        }).map(function (c) {
+          var prioCls = c.priority === 'Urgent' ? 'bg-danger-surface text-on-danger-surface' : 'bg-warning-surface text-on-warning-surface';
+          var statCls = c.status === 'Resolved' ? 'bg-success-surface text-on-success-surface' : 'bg-info-surface text-on-info-surface';
+          var rowBg = c.id === activeTicketId ? 'bg-secondary-bg' : 'hover:bg-secondary-bg';
+          return '<tr data-ticket-id="' + c.id + '" class="ticket-row cursor-pointer ' + rowBg + '">'
+            + '<td class="py-md px-lg font-body text-body-sm text-primary-text tabular-nums">' + c.id + '</td>'
+            + '<td class="py-md px-lg"><p class="font-label text-label-md text-primary-text">' + c.customer + '</p><p class="font-caption text-caption text-secondary-text">' + c.subject + '</p></td>'
+            + '<td class="py-md px-lg"><span class="inline-flex px-sm py-xs rounded-full font-label text-label-sm ' + prioCls + '">' + c.priority + '</span></td>'
+            + '<td class="py-md px-lg"><span class="inline-flex px-sm py-xs rounded-full font-label text-label-sm ' + statCls + '">' + c.status + '</span></td>'
+            + '</tr>';
+        }).join('');
+
+        document.querySelectorAll('.ticket-row').forEach(function (row) {
+          row.addEventListener('click', function () {
+            selectTicket(row.getAttribute('data-ticket-id'));
+          });
+        });
+      }
+
+      document.getElementById('complaint-search').addEventListener('input', renderComplaints);
+      document.getElementById('ai-generate-btn').addEventListener('click', function () {
+        var t = complaints.find(function (c) { return c.id === activeTicketId; }) || complaints[0];
+        document.getElementById('ai-reply-textarea').value = buildDraft(t);
+      });
+      document.getElementById('ai-copy-btn').addEventListener('click', function () {
+        var txt = document.getElementById('ai-reply-textarea').value;
+        if (navigator.clipboard) { try { navigator.clipboard.writeText(txt); } catch (err) {} }
+        var lbl = document.getElementById('ai-copy-label');
+        lbl.textContent = 'Copied!';
+        setTimeout(function () { lbl.textContent = 'Copy Reply'; }, 1500);
+      });
+      document.getElementById('ai-resolve-btn').addEventListener('click', function () {
+        complaints = complaints.map(function (c) { if (c.id === activeTicketId) c.status = 'Resolved'; return c; });
+        renderComplaints();
+      });
+      selectTicket('TKT-1042');
+    })();
+  </script>
+
+
+</body></html>
