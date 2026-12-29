@@ -117,7 +117,7 @@ npm run build
 
 3. **Pricing & Break-Even (`/pricing`)**
    - Check the saved scenario **Anker Soundcore R50i Earbuds** or select `SKU-ANK-50` from **Load Cost from Inventory**.
-   - **Example:** Fixed Cost `৳45,000`, Variable Cost `৳1,450`, Target Margin `30%`, Expected Qty `200` → **Recommended Selling Price `৳2,071`**, **Break-even `73` units**, **Projected Profit `৳79,286`**.
+   - **Example:** Fixed Cost `৳45,000`, Variable Cost `৳1,450`, Target Margin `30%`, Expected Qty `200` → **Recommended Selling Price `৳2,071`**, **Break-even `73` units**, **Projected Profit `৳79,200`**.
    - **Test:** Change margin to `35%` or increase fixed cost and watch the selling price, break-even quantity, and chart update live. Save a new scenario to confirm persistence.
 
 4. **Sales & Leads (`/sales`)**
